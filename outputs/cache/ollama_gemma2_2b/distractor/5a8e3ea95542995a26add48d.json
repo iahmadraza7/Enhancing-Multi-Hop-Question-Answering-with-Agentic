@@ -1,0 +1,155 @@
+{
+  "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "I need to find information about the director of \"Big Stone Gap\" and their location.",
+      "action": "search[Big Stone Gap director location]",
+      "action_type": "search",
+      "observation": "[1] C. Bascom Slemp Federal Building: The C. Bascom Slemp Federal Building, also known as the Big Stone Gap Post Office and U.S. Post Office and Courthouse, is a historic courthouse and post office building located in Big Stone Gap, Wise County, Virginia.\n[2] Big Stone Gap (film): Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n[3] Big Stone Gap (film): "
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find the director's name and their location based on the provided information.",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    },
+    {
+      "step_number": 3,
+      "thought": "I need to find the director's location based on the provided information.",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    },
+    {
+      "step_number": 4,
+      "thought": "No thought provided",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    },
+    {
+      "step_number": 5,
+      "thought": "I need to find the director's location based on the provided information.",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    },
+    {
+      "step_number": 6,
+      "thought": "No thought provided",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    },
+    {
+      "step_number": 7,
+      "thought": "No thought provided",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    },
+    {
+      "step_number": 8,
+      "thought": "I need to find the director's location based on the provided information.",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    },
+    {
+      "step_number": 9,
+      "thought": "No thought provided",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    },
+    {
+      "step_number": 10,
+      "thought": "No thought provided",
+      "action": "lookup[Adriana Trigiani]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n  2. Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society."
+    }
+  ],
+  "final_answer": "Unable to determine answer",
+  "success": false,
+  "total_steps": 10,
+  "verification_label": null,
+  "verification_confidence": null,
+  "abstained": false,
+  "num_retrieved_passages": 10,
+  "retrieved_passages": [
+    {
+      "doc_id": 200936,
+      "title": "C. Bascom Slemp Federal Building",
+      "text": "The C. Bascom Slemp Federal Building, also known as the Big Stone Gap Post Office and U.S. Post Office and Courthouse, is a historic courthouse and post office building located in Big Stone Gap, Wise County, Virginia.",
+      "score": 5.888792037963867,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 613724,
+      "title": "Big Stone Gap (film)",
+      "text": "Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.",
+      "score": 5.63787841796875,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200943,
+      "title": "Big Stone Gap (film)",
+      "text": "Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.",
+      "score": 5.63787841796875,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 413408,
+      "title": "Christ Episcopal Church (Big Stone Gap, Virginia)",
+      "text": "Christ Episcopal Church, also known as Christ Church; Big Stone Gap, is a historic Episcopal church located at 100 Clinton Avenue in Big Stone Gap, Wise County, Virginia.",
+      "score": 5.499608039855957,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 455943,
+      "title": "Christ Episcopal Church (Big Stone Gap, Virginia)",
+      "text": "Christ Episcopal Church, also known as Christ Church; Big Stone Gap, is a historic Episcopal church located at 100 Clinton Avenue in Big Stone Gap, Wise County, Virginia.",
+      "score": 5.499608039855957,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200946,
+      "title": "Christ Episcopal Church (Big Stone Gap, Virginia)",
+      "text": "Christ Episcopal Church, also known as Christ Church; Big Stone Gap, is a historic Episcopal church located at 100 Clinton Avenue in Big Stone Gap, Wise County, Virginia.",
+      "score": 5.499608039855957,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200951,
+      "title": "Terrace Park Girl Scout Cabin",
+      "text": "Terrace Park Girl Scout Cabin, also known as the Big Stone Gap Girl Scout Cabin, is a historic Girl Scouts of America clubhouse located at Big Stone Gap, Wise County, Virginia.",
+      "score": 4.847751140594482,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200934,
+      "title": "Union High School (Big Stone Gap, Virginia)",
+      "text": "Union High School, located in Big Stone Gap, Virginia, is part of Wise County Public Schools.",
+      "score": 2.0770342350006104,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200932,
+      "title": "East Stone Gap, Virginia",
+      "text": " East Stone Gap is an eastern suburb of Big Stone Gap; U.S. Route 23 separates the two settlements.",
+      "score": 1.8281052112579346,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 200931,
+      "title": "East Stone Gap, Virginia",
+      "text": "East Stone Gap is an unincorporated community in Wise County, Virginia, United States.",
+      "score": 1.2425163984298706,
+      "sentence_idx": 0
+    }
+  ]
+}

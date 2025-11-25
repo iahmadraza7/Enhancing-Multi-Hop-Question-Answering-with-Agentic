@@ -1,0 +1,358 @@
+{
+  "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "I need to find information about the actress who played Corliss Archer in the 1950 film \"Kiss and Tell\" to identify her government position.",
+      "action": "search[actresses who played Corliss Archer]",
+      "action_type": "search",
+      "observation": "[1] Major Dad:  The cast also includes Beverly Archer, Matt Mulhern, Jon Cypher, Marisa Ryan, Nicole Dubuc, and Chelsea Hertford.\n[2] Narrow Margin:  The film stars Gene Hackman and Anne Archer.\n[3] Kathryn Janeway:  In all of her screen appearances, she was played by actress Kate Mulgrew.\n[4] Mountain Moonlight:  The film stars Leon Weaver, Frank Weaver, June Weaver, Betty Jane Rhodes, John Archer and Kane Richmond.\n[5] Edward Scissorhands:  Additional roles were played by Dianne Wiest, Anthony"
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find information about the actress who played Corliss Archer in the 1950 film \"Kiss and Tell\" to identify her government position.",
+      "action": "search[Anne Archer film roles]",
+      "action_type": "search",
+      "observation": "[1] Narrow Margin:  The film stars Gene Hackman and Anne Archer.\n[2] Merle Oberon:  She began her film career in British films as Anne Boleyn in \"The Private Life of Henry VIII\" (1933).\n[3] Kelly Metzger:  After making her debut in the title role of \"Anne of Green Gables\", she performed on the stage with several Vancouver based theatrical companies.\n[4] Kelly Metzger:  After making her debut in the title role of \"Anne of Green Gables\", she performed on the stage with several Vancouver based thea"
+    },
+    {
+      "step_number": 3,
+      "thought": "I need to find information about the film \"Kiss and Tell\" (1950) to identify the actress who played Corliss Archer.",
+      "action": "search[1950 Kiss and Tell cast]",
+      "action_type": "search",
+      "observation": "[1] The Kiss (1929 film): The Kiss is a 1929 American silent drama film from Metro-Goldwyn-Mayer directed by Jacques Feyder and starring Greta Garbo, Conrad Nagel and Lew Ayres in his first feature film.\n[2] Tell England (film): Tell England is a 1931 British drama film directed by Anthony Asquith and Geoffrey Barkas and starring Fay Compton, Tony Bruce and Carl Harbord.\n[3] Tell England (film): Tell England is a 1931 British drama film directed by Anthony Asquith and Geoffrey Barkas and starrin"
+    },
+    {
+      "step_number": 4,
+      "thought": "I need to find information about the actress who played Corliss Archer in the film \"Kiss and Tell\" (1950) to identify her government position.",
+      "action": "lookup[text]Anne Archer politician[any relevant text]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 5,
+      "thought": "Since no matches were found for Anne Archer as a politician, I will try searching for information about the actress who played Corliss Archer in the film \"Kiss and Tell\" (1950) to identify her government position.",
+      "action": "search[Anne Archer film roles]",
+      "action_type": "search",
+      "observation": "[1] Narrow Margin:  The film stars Gene Hackman and Anne Archer.\n[2] Merle Oberon:  She began her film career in British films as Anne Boleyn in \"The Private Life of Henry VIII\" (1933).\n[3] Kelly Metzger:  After making her debut in the title role of \"Anne of Green Gables\", she performed on the stage with several Vancouver based theatrical companies.\n[4] Kelly Metzger:  After making her debut in the title role of \"Anne of Green Gables\", she performed on the stage with several Vancouver based thea"
+    },
+    {
+      "step_number": 6,
+      "thought": "I need to find information about the government position held by Anne Archer, as she is likely the woman who portrayed Corliss Archer in the film \"Kiss and Tell\".",
+      "action": "search[Anne Archer government role]",
+      "action_type": "search",
+      "observation": "[1] Michelle Roberts:  She served as a minister in the governments of Geoff Gallop and Alan Carpenter between 2001 and 2008.\n[2] The Prodigal Daughter:  The novel, one of Archer's best sellers, portrays Florentyna's life from early childhood to her final ascension to the position of President of United States.\n[3] Peggy Antrobus:  She served as Advisor on Women’s Affairs to the government of Jamaica, and as United Nations advisor to the Barbados Ministry of Social Transformation.\n[4] Anne Hamilt"
+    },
+    {
+      "step_number": 7,
+      "thought": "I need to find information about Anne Archer's government position to identify her role in the film \"Kiss and Tell\".",
+      "action": "lookup[text]Anne Archer politician[Minister]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 8,
+      "thought": "Since no matches were found for Anne Archer as a minister, I will try searching for information about the actress who played Corliss Archer in the film \"Kiss and Tell\" (1950) to identify her government position.",
+      "action": "search[Anne Archer film roles]",
+      "action_type": "search",
+      "observation": "[1] Narrow Margin:  The film stars Gene Hackman and Anne Archer.\n[2] Merle Oberon:  She began her film career in British films as Anne Boleyn in \"The Private Life of Henry VIII\" (1933).\n[3] Kelly Metzger:  After making her debut in the title role of \"Anne of Green Gables\", she performed on the stage with several Vancouver based theatrical companies.\n[4] Kelly Metzger:  After making her debut in the title role of \"Anne of Green Gables\", she performed on the stage with several Vancouver based thea"
+    },
+    {
+      "step_number": 9,
+      "thought": "I need to find information about the government position held by Anne Archer, as she is likely the woman who portrayed Corliss Archer in the film \"Kiss and Tell\".",
+      "action": "search[Anne Archer government role]",
+      "action_type": "search",
+      "observation": "[1] Michelle Roberts:  She served as a minister in the governments of Geoff Gallop and Alan Carpenter between 2001 and 2008.\n[2] The Prodigal Daughter:  The novel, one of Archer's best sellers, portrays Florentyna's life from early childhood to her final ascension to the position of President of United States.\n[3] Peggy Antrobus:  She served as Advisor on Women’s Affairs to the government of Jamaica, and as United Nations advisor to the Barbados Ministry of Social Transformation.\n[4] Anne Hamilt"
+    },
+    {
+      "step_number": 10,
+      "thought": "I need to find information about Anne Archer's government position to identify her role in the film \"Kiss and Tell\".",
+      "action": "search[Anne Archer government role]",
+      "action_type": "search",
+      "observation": "[1] Michelle Roberts:  She served as a minister in the governments of Geoff Gallop and Alan Carpenter between 2001 and 2008.\n[2] The Prodigal Daughter:  The novel, one of Archer's best sellers, portrays Florentyna's life from early childhood to her final ascension to the position of President of United States.\n[3] Peggy Antrobus:  She served as Advisor on Women’s Affairs to the government of Jamaica, and as United Nations advisor to the Barbados Ministry of Social Transformation.\n[4] Anne Hamilt"
+    }
+  ],
+  "final_answer": "Unable to determine answer",
+  "success": false,
+  "total_steps": 10,
+  "verification_label": null,
+  "verification_confidence": null,
+  "abstained": false,
+  "num_retrieved_passages": 39,
+  "retrieved_passages": [
+    {
+      "doc_id": 805676,
+      "title": "Major Dad",
+      "text": " The cast also includes Beverly Archer, Matt Mulhern, Jon Cypher, Marisa Ryan, Nicole Dubuc, and Chelsea Hertford.",
+      "score": 2.2401328086853027,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 665783,
+      "title": "Narrow Margin",
+      "text": " The film stars Gene Hackman and Anne Archer.",
+      "score": 1.5948630571365356,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 95238,
+      "title": "Kathryn Janeway",
+      "text": " In all of her screen appearances, she was played by actress Kate Mulgrew.",
+      "score": 0.6362166404724121,
+      "sentence_idx": 4
+    },
+    {
+      "doc_id": 25373,
+      "title": "Mountain Moonlight",
+      "text": " The film stars Leon Weaver, Frank Weaver, June Weaver, Betty Jane Rhodes, John Archer and Kane Richmond.",
+      "score": 0.1697825789451599,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 725312,
+      "title": "Edward Scissorhands",
+      "text": " Additional roles were played by Dianne Wiest, Anthony Michael Hall, Kathy Baker, Vincent Price and Alan Arkin.",
+      "score": 0.11726676672697067,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 290691,
+      "title": "Edward Scissorhands",
+      "text": " Additional roles were played by Dianne Wiest, Anthony Michael Hall, Kathy Baker, Vincent Price and Alan Arkin.",
+      "score": 0.11726676672697067,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 195438,
+      "title": "Edward Scissorhands",
+      "text": " Additional roles were played by Dianne Wiest, Anthony Michael Hall, Kathy Baker, Vincent Price and Alan Arkin.",
+      "score": 0.11726676672697067,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 37898,
+      "title": "Edward Scissorhands",
+      "text": " Additional roles were played by Dianne Wiest, Anthony Michael Hall, Kathy Baker, Vincent Price and Alan Arkin.",
+      "score": 0.11726676672697067,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 690693,
+      "title": "Edward Scissorhands",
+      "text": " Additional roles were played by Dianne Wiest, Anthony Michael Hall, Kathy Baker, Vincent Price and Alan Arkin.",
+      "score": 0.11726676672697067,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 134656,
+      "title": "Men Don't Leave",
+      "text": " Chris O'Donnell, Arliss Howard, Joan Cusack, Charlie Korsmo and Kathy Bates also co-star in this film.",
+      "score": -0.4328746199607849,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 269398,
+      "title": "Merle Oberon",
+      "text": " She began her film career in British films as Anne Boleyn in \"The Private Life of Henry VIII\" (1933).",
+      "score": 2.646479606628418,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 445530,
+      "title": "Kelly Metzger",
+      "text": " After making her debut in the title role of \"Anne of Green Gables\", she performed on the stage with several Vancouver based theatrical companies.",
+      "score": 2.121258020401001,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 581080,
+      "title": "Kelly Metzger",
+      "text": " After making her debut in the title role of \"Anne of Green Gables\", she performed on the stage with several Vancouver based theatrical companies.",
+      "score": 2.121258020401001,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 297479,
+      "title": "June Squibb",
+      "text": " She played supporting characters in various films, such as \"Alice\", \"Scent of a Woman\", \"The Age of Innocence\", \"In & Out\" and \"Far from Heaven\".",
+      "score": 1.6961359977722168,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 273793,
+      "title": "Hannah Taylor-Gordon",
+      "text": " She is best known for her role as Anne Frank in the TV miniseries \"\" for which she received both an Emmy and a Golden Globe nomination.",
+      "score": 0.9531124830245972,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 722432,
+      "title": "Becoming Jane",
+      "text": " American actress Anne Hathaway stars as the title character, while her romantic interest is played by Scottish actor James McAvoy.",
+      "score": 0.7674619555473328,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 546079,
+      "title": "Becoming Jane",
+      "text": " American actress Anne Hathaway stars as the title character, while her romantic interest is played by Scottish actor James McAvoy.",
+      "score": 0.7674619555473328,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 612883,
+      "title": "Persuasion (2007 film)",
+      "text": " Sally Hawkins stars as the protagonist Anne Elliot, while Rupert Penry-Jones plays Frederick Wentworth.",
+      "score": 0.6105585098266602,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 30693,
+      "title": "Toby Tarnow",
+      "text": " She was the first actress to portray the popular Anne Shirley of Anne of Green Gables in Canadian radio then in Canadian television in a 1956 television movie.",
+      "score": 0.3443104326725006,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 688202,
+      "title": "The Kiss (1929 film)",
+      "text": "The Kiss is a 1929 American silent drama film from Metro-Goldwyn-Mayer directed by Jacques Feyder and starring Greta Garbo, Conrad Nagel and Lew Ayres in his first feature film.",
+      "score": 3.614701747894287,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 277231,
+      "title": "Tell England (film)",
+      "text": "Tell England is a 1931 British drama film directed by Anthony Asquith and Geoffrey Barkas and starring Fay Compton, Tony Bruce and Carl Harbord.",
+      "score": 2.186823606491089,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 348065,
+      "title": "Tell England (film)",
+      "text": "Tell England is a 1931 British drama film directed by Anthony Asquith and Geoffrey Barkas and starring Fay Compton, Tony Bruce and Carl Harbord.",
+      "score": 2.186823606491089,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 700460,
+      "title": "A Kiss for Corliss",
+      "text": " It is a sequel to the 1945 film \"Kiss and Tell\".",
+      "score": 1.9023809432983398,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 768323,
+      "title": "The Kiss (1988 film)",
+      "text": "The Kiss is a 1988 American horror film directed by Pen Densham and starring Joanna Pacula and Meredith Salenger.",
+      "score": 1.5800286531448364,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 466685,
+      "title": "Crooks and Coronets",
+      "text": " It starred Telly Savalas, Edith Evans, Warren Oates, Cesar Romero and Harry H. Corbett.",
+      "score": 1.4965358972549438,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 724945,
+      "title": "The Love Match",
+      "text": " A TV spin-off series \"Love and Kisses\", appeared later in 1955.",
+      "score": -0.013206515461206436,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 329075,
+      "title": "Gun Smoke (1931 film)",
+      "text": " The film stars Richard Arlen, Mary Brian, William \"Stage\" Boyd, Eugene Pallette, Charles Winninger, Louise Fazenda and Brooks Benedict.",
+      "score": -0.3019607663154602,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 330988,
+      "title": "The Men (film)",
+      "text": "The Men is a 1950 American drama film directed by Fred Zinnemann, written by Carl Foreman, and starring Marlon Brando, Teresa Wright and Everett Sloane.",
+      "score": -0.43690815567970276,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 809433,
+      "title": "The World's Greatest Athlete",
+      "text": " It starred John Amos, Roscoe Lee Browne, Tim Conway, Dayle Haddon, and Jan-Michael Vincent.",
+      "score": -0.6395478248596191,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 240663,
+      "title": "Michelle Roberts",
+      "text": " She served as a minister in the governments of Geoff Gallop and Alan Carpenter between 2001 and 2008.",
+      "score": -0.30035287141799927,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 320094,
+      "title": "The Prodigal Daughter",
+      "text": " The novel, one of Archer's best sellers, portrays Florentyna's life from early childhood to her final ascension to the position of President of United States.",
+      "score": -0.9869683384895325,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 203802,
+      "title": "Peggy Antrobus",
+      "text": " She served as Advisor on Women’s Affairs to the government of Jamaica, and as United Nations advisor to the Barbados Ministry of Social Transformation.",
+      "score": -1.805985689163208,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 87864,
+      "title": "Anne Hamilton, Countess of Huntly",
+      "text": " Anne was the wife of George Gordon, 5th Earl of Huntly, Lord Chancellor of Scotland and a chief conspirator during the reign of Queen Mary.",
+      "score": -1.9303784370422363,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 771096,
+      "title": "Mary Riddle",
+      "text": " During World War II, she was recruited by the government to inspect civilian aircraft and work as an aircraft maintenance advisor.",
+      "score": -2.4544708728790283,
+      "sentence_idx": 10
+    },
+    {
+      "doc_id": 326861,
+      "title": "Jashumatiben Korat",
+      "text": " Later in 2001 she was appointed as State Minister for Women and Child Welfare.",
+      "score": -3.2126145362854004,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 490338,
+      "title": "Jashumatiben Korat",
+      "text": " Later in 2001 she was appointed as State Minister for Women and Child Welfare.",
+      "score": -3.2126145362854004,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 707874,
+      "title": "Rosie Winterton",
+      "text": " She served under Prime Minister Gordon Brown as the Minister for Work and Pensions from 2008 to 2009, and the Minister for Local Government from 2009 to 2010.",
+      "score": -3.2235991954803467,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 670693,
+      "title": "Rosie Winterton",
+      "text": " She served under Prime Minister Gordon Brown as the Minister for Work and Pensions from 2008 to 2009, and the Minister for Local Government from 2009 to 2010.",
+      "score": -3.2235991954803467,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 89927,
+      "title": "Rosie Winterton",
+      "text": " She served under Prime Minister Gordon Brown as the Minister for Work and Pensions from 2008 to 2009, and the Minister for Local Government from 2009 to 2010.",
+      "score": -3.2235991954803467,
+      "sentence_idx": 2
+    }
+  ]
+}

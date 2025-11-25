@@ -1,0 +1,99 @@
+{
+  "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "No thought provided",
+      "action": "search[Big Stone Gap director]",
+      "action_type": "search",
+      "observation": "[1] Big Stone Gap (film): Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n[2] Big Stone Gap (film): Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n[3] Terrace Park Girl Scout Cabin: Terrace Park Girl Scout Cabin"
+    },
+    {
+      "step_number": 2,
+      "thought": "No thought provided",
+      "action": "finish[Adriana Trigiani, the director of \"Big Stone Gap,\" is not based in any specific New York city according to the provided information.]",
+      "action_type": "finish",
+      "observation": "Finished with answer: Adriana Trigiani, the director of \"Big Stone Gap,\" is not based in any specific New York city according to the provided information."
+    }
+  ],
+  "final_answer": "Adriana Trigiani, the director of \"Big Stone Gap,\" is not based in any specific New York city according to the provided information.",
+  "success": true,
+  "total_steps": 2,
+  "verification_label": "ABSTAIN",
+  "verification_confidence": 0.0,
+  "abstained": true,
+  "num_retrieved_passages": 10,
+  "retrieved_passages": [
+    {
+      "doc_id": 613724,
+      "title": "Big Stone Gap (film)",
+      "text": "Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.",
+      "score": 9.490230560302734,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200943,
+      "title": "Big Stone Gap (film)",
+      "text": "Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.",
+      "score": 9.490230560302734,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200951,
+      "title": "Terrace Park Girl Scout Cabin",
+      "text": "Terrace Park Girl Scout Cabin, also known as the Big Stone Gap Girl Scout Cabin, is a historic Girl Scouts of America clubhouse located at Big Stone Gap, Wise County, Virginia.",
+      "score": 3.190300226211548,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200944,
+      "title": "Big Stone Gap (film)",
+      "text": " Based on Trigiani's 2000 best-selling novel of the same name, the story is set in the actual Virginia town of Big Stone Gap circa 1970s.",
+      "score": 1.1666936874389648,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 613725,
+      "title": "Big Stone Gap (film)",
+      "text": " Based on Trigiani's 2000 best-selling novel of the same name, the story is set in the actual Virginia town of Big Stone Gap circa 1970s.",
+      "score": 1.1666936874389648,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 102461,
+      "title": "Oliver Stone",
+      "text": "William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.",
+      "score": -1.9411636590957642,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 463625,
+      "title": "Oliver Stone",
+      "text": "William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.",
+      "score": -1.9411636590957642,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 448346,
+      "title": "Ben-Gurion National Solar Energy Center",
+      "text": " Its director is David Faiman.",
+      "score": -2.665311336517334,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 346854,
+      "title": "Cognitive Computing Research Group",
+      "text": " The director is Stan Franklin.",
+      "score": -3.7241780757904053,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 282955,
+      "title": "When Time Ran Out",
+      "text": " It was directed by James Goldstone.",
+      "score": -4.263213634490967,
+      "sentence_idx": 1
+    }
+  ]
+}

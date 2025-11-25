@@ -1,0 +1,323 @@
+{
+  "question": "The director of the romantic comedy \"Big Stone Gap\" is based in what New York city?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "I need to find information about the director of the movie \"Big Stone Gap\" and their connection to a specific New York city.",
+      "action": "search[Big Stone Gap director]",
+      "action_type": "search",
+      "observation": "[1] Big Stone Gap (film): Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n[2] Big Stone Gap (film): Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.\n[3] Terrace Park Girl Scout Cabin: Terrace Park Girl Scout Cabin"
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find information about the director of the movie \"Big Stone Gap\" and their connection to a specific New York city.",
+      "action": "search[Oliver Stone director]",
+      "action_type": "search",
+      "observation": "[1] Oliver Stone: William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.\n[2] Oliver Stone: William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.\n[3] Oliver Stone:  As a director, Stone achieved prominence as director/writer of the war drama \"Platoon\" (1986), for which Stone won the Academy Award for Best Director; the film "
+    },
+    {
+      "step_number": 3,
+      "thought": "I need to find information about a specific New York city that is connected to Oliver Stone, the director of the movie \"Big Stone Gap\".",
+      "action": "search[Oliver Stone New York City]",
+      "action_type": "search",
+      "observation": "[1] Oliver Stone: William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.\n[2] Oliver Stone: William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.\n[3] Katherine Oliver:  Oliver was the main liaison between the Mayor's Office and Hollywood and aimed \"to make filmmakers and production companies happy to return to New York.\"\n[4]"
+    },
+    {
+      "step_number": 4,
+      "thought": "I need to find information about the specific New York city that is connected to Oliver Stone, the director of the movie \"Big Stone Gap\", and determine which one is the correct answer.",
+      "action": "lookup[text]=New York City in Katherine Oliver's statement",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 5,
+      "thought": "I need to find information about a specific New York city that is connected to Oliver Stone, the director of the movie \"Big Stone Gap\", and determine which one is the correct answer.",
+      "action": "search[Oliver Stone New York City]",
+      "action_type": "search",
+      "observation": "[1] Oliver Stone: William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.\n[2] Oliver Stone: William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.\n[3] Katherine Oliver:  Oliver was the main liaison between the Mayor's Office and Hollywood and aimed \"to make filmmakers and production companies happy to return to New York.\"\n[4]"
+    },
+    {
+      "step_number": 6,
+      "thought": "I need to find information about the specific New York city that is connected to Oliver Stone, the director of the movie \"Big Stone Gap\", and determine which one is the correct answer.",
+      "action": "lookup[text]=New York City in Katherine Oliver's statement",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 7,
+      "thought": "I need to find information about a specific New York city that is connected to Rob Stone, an American music, media and branding executive based in New York City.",
+      "action": "search[Rob Stone New York City]",
+      "action_type": "search",
+      "observation": "[1] Rob Stone (entrepreneur): Rob Stone (born July 12, 1968) is an American music, media and branding executive based in New York City.\n[2] Rob Stone (rapper): Jaylen Robinson (born January 25, 1995), known professionally as Rob Stone (stylized as Rob $tone), is an American rapper from San Diego, California.\n[3] Rob Stone (actor): Rob Stone (born September 26, 1962) is an American actor and director from Dallas, Texas, best known for playing teen Kevin Owens on the 1985–1990 sitcom \"Mr. Belveder"
+    },
+    {
+      "step_number": 8,
+      "thought": "I need to find information about the specific New York city that is connected to Rob Stone, an American music, media and branding executive based in New York City.",
+      "action": "lookup[text]=New York City in Rob Stone (entrepreneur)'s statement",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 9,
+      "thought": "I need to find information about the specific New York city that is connected to Rob Stone, an American music, media and branding executive based in New York City.",
+      "action": "search[Rob Stone New York City]",
+      "action_type": "search",
+      "observation": "[1] Rob Stone (entrepreneur): Rob Stone (born July 12, 1968) is an American music, media and branding executive based in New York City.\n[2] Rob Stone (rapper): Jaylen Robinson (born January 25, 1995), known professionally as Rob Stone (stylized as Rob $tone), is an American rapper from San Diego, California.\n[3] Rob Stone (actor): Rob Stone (born September 26, 1962) is an American actor and director from Dallas, Texas, best known for playing teen Kevin Owens on the 1985–1990 sitcom \"Mr. Belveder"
+    },
+    {
+      "step_number": 10,
+      "thought": "I need to find information about the specific New York city that is connected to Rob Stone, an American music, media and branding executive based in New York City.",
+      "action": "lookup[text]=New York City in Rob Stone (rapper)'s statement",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    }
+  ],
+  "final_answer": "Unable to determine answer",
+  "success": false,
+  "total_steps": 10,
+  "verification_label": null,
+  "verification_confidence": null,
+  "abstained": false,
+  "num_retrieved_passages": 34,
+  "retrieved_passages": [
+    {
+      "doc_id": 613724,
+      "title": "Big Stone Gap (film)",
+      "text": "Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.",
+      "score": 9.490230560302734,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200943,
+      "title": "Big Stone Gap (film)",
+      "text": "Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.",
+      "score": 9.490230560302734,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200951,
+      "title": "Terrace Park Girl Scout Cabin",
+      "text": "Terrace Park Girl Scout Cabin, also known as the Big Stone Gap Girl Scout Cabin, is a historic Girl Scouts of America clubhouse located at Big Stone Gap, Wise County, Virginia.",
+      "score": 3.190300226211548,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 200944,
+      "title": "Big Stone Gap (film)",
+      "text": " Based on Trigiani's 2000 best-selling novel of the same name, the story is set in the actual Virginia town of Big Stone Gap circa 1970s.",
+      "score": 1.1666936874389648,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 613725,
+      "title": "Big Stone Gap (film)",
+      "text": " Based on Trigiani's 2000 best-selling novel of the same name, the story is set in the actual Virginia town of Big Stone Gap circa 1970s.",
+      "score": 1.1666936874389648,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 102461,
+      "title": "Oliver Stone",
+      "text": "William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.",
+      "score": -1.9411636590957642,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 463625,
+      "title": "Oliver Stone",
+      "text": "William Oliver Stone (born September 15, 1946) is an American screenwriter, film producer, and director of motion pictures and documentaries.",
+      "score": -1.9411636590957642,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 448346,
+      "title": "Ben-Gurion National Solar Energy Center",
+      "text": " Its director is David Faiman.",
+      "score": -2.665311336517334,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 346854,
+      "title": "Cognitive Computing Research Group",
+      "text": " The director is Stan Franklin.",
+      "score": -3.7241780757904053,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 282955,
+      "title": "When Time Ran Out",
+      "text": " It was directed by James Goldstone.",
+      "score": -4.263213634490967,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 463628,
+      "title": "Oliver Stone",
+      "text": " As a director, Stone achieved prominence as director/writer of the war drama \"Platoon\" (1986), for which Stone won the Academy Award for Best Director; the film was awarded Best Picture.",
+      "score": 6.856841087341309,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 102464,
+      "title": "Oliver Stone",
+      "text": " As a director, Stone achieved prominence as director/writer of the war drama \"Platoon\" (1986), for which Stone won the Academy Award for Best Director; the film was awarded Best Picture.",
+      "score": 6.856841087341309,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 34866,
+      "title": "Ron Kovic",
+      "text": " He is best known as the author of his 1976 memoir \"Born on the Fourth of July\", which was made into the Academy Award–winning eponymous film in 1989 directed by Oliver Stone.",
+      "score": 6.173209190368652,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 102452,
+      "title": "Stanley Weiser",
+      "text": " His screen credits include \"Wall Street\" and \"W.\", both directed by Oliver Stone.",
+      "score": 5.891647815704346,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 356279,
+      "title": "Alexander (2004 film)",
+      "text": " It was directed by Oliver Stone, with Colin Farrell in the title role.",
+      "score": 5.557559967041016,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 544665,
+      "title": "Alexander (2004 film)",
+      "text": " It was directed by Oliver Stone, with Colin Farrell in the title role.",
+      "score": 5.557559967041016,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 102466,
+      "title": "Oliver Stone",
+      "text": " He continued the series with \"Born on the Fourth of July\" (1989)—for which Stone won his second Best Director Oscar—and \"Heaven & Earth\" (1993).",
+      "score": 4.8599772453308105,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 463630,
+      "title": "Oliver Stone",
+      "text": " He continued the series with \"Born on the Fourth of July\" (1989)—for which Stone won his second Best Director Oscar—and \"Heaven & Earth\" (1993).",
+      "score": 4.8599772453308105,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 365566,
+      "title": "Katherine Oliver",
+      "text": " Oliver was the main liaison between the Mayor's Office and Hollywood and aimed \"to make filmmakers and production companies happy to return to New York.\"",
+      "score": 3.1738944053649902,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 636715,
+      "title": "Katherine Oliver",
+      "text": " Oliver was the main liaison between the Mayor's Office and Hollywood and aimed \"to make filmmakers and production companies happy to return to New York.\"",
+      "score": 3.1738944053649902,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 811292,
+      "title": "Katherine Oliver",
+      "text": " Oliver was the main liaison between the Mayor's Office and Hollywood and aimed \"to make filmmakers and production companies happy to return to New York.\"",
+      "score": 3.1738944053649902,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 644642,
+      "title": "Rob Stone (entrepreneur)",
+      "text": "Rob Stone (born July 12, 1968) is an American music, media and branding executive based in New York City.",
+      "score": 0.5885190963745117,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 357790,
+      "title": "Oliver! (soundtrack)",
+      "text": "Oliver!",
+      "score": -0.9261989593505859,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 357781,
+      "title": "Oliver! (film)",
+      "text": "Oliver!",
+      "score": -0.9261989593505859,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 123900,
+      "title": "Oliver! (film)",
+      "text": "Oliver!",
+      "score": -0.9261989593505859,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 644632,
+      "title": "Rob Stone (rapper)",
+      "text": "Jaylen Robinson (born January 25, 1995), known professionally as Rob Stone (stylized as Rob $tone), is an American rapper from San Diego, California.",
+      "score": 4.832303047180176,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 644640,
+      "title": "Rob Stone (actor)",
+      "text": "Rob Stone (born September 26, 1962) is an American actor and director from Dallas, Texas, best known for playing teen Kevin Owens on the 1985–1990 sitcom \"Mr. Belvedere\".",
+      "score": 4.527754306793213,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 644645,
+      "title": "Rob Stone",
+      "text": "Rob Stone is a sports commentator for Fox Sports.",
+      "score": 3.061944007873535,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 10774,
+      "title": "Bernard Stone",
+      "text": " Stone was also Vice Mayor of the City of Chicago from 1998 to 2011.",
+      "score": 0.7286300659179688,
+      "sentence_idx": 4
+    },
+    {
+      "doc_id": 239043,
+      "title": "Roy Mayorga",
+      "text": "Roy Maurice Mayorga (born April 6, 1970 in New York City, New York) is an American musician, best known as the drummer for the American hard rock band Stone Sour.",
+      "score": -0.7475765347480774,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 127540,
+      "title": "Joshua Seftel",
+      "text": "[1] He currently lives in New York City and is represented by Creative Artists Agency in Los Angeles.",
+      "score": -1.4840502738952637,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 251398,
+      "title": "Chandler Burr",
+      "text": " He lives in New York City.",
+      "score": -1.5223431587219238,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 131501,
+      "title": "William E. Ford",
+      "text": " He lives in New York City.",
+      "score": -1.5223431587219238,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 803992,
+      "title": "William E. Ford",
+      "text": " He lives in New York City.",
+      "score": -1.5223431587219238,
+      "sentence_idx": 3
+    }
+  ]
+}

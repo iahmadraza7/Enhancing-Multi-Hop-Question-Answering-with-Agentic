@@ -1,0 +1,176 @@
+{
+  "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "No thought provided",
+      "action": "search[Corliss Archer Kiss and Tell]",
+      "action_type": "search",
+      "observation": "[1] A Kiss for Corliss: A Kiss for Corliss is a 1949 American comedy film directed by Richard Wallace and written by Howard Dimsdale.\n[2] A Kiss for Corliss:  \"A Kiss for Corliss\" was retitled \"Almost a Bride\" before release and this title appears in the title sequence.\n[3] A Kiss for Corliss:  It is a sequel to the 1945 film \"Kiss and Tell\".\n[4] Lena Kundera and Bianca Montgomery:  The characters are the first to share a same-sex kiss in American soap opera history.\n[5] Tell 'Em: \"Tell 'Em\" is "
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find more information about Lena Kundera and Bianca Montgomery, as they are mentioned in connection with \"Kiss and Tell.\" Since no direct link between them is given for a Wikipedia search query that would yield their roles' details including the actresses themselves or her government position if any.",
+      "action": "search[Lena Kundera]",
+      "action_type": "search",
+      "observation": "[1] Lena Kundera and Bianca Montgomery: Lena Kundera and Bianca Montgomery are fictional characters from the American daytime drama \"All My Children\".\n[2] Ludvík Kundera: Ludvík Kundera (22 March 1920 – 17 August 2010) was a Czech writer, translator, poet, playwright, editor and literary historian.\n[3] Lena T. Hansson: Lena Teresia Hansson (born 18 May 1955) is a Swedish actress.\n[4] Lena Hall: Lena Hall (Celina Consuela Gabriella Carvajal) (born January 30, 1980) is an American actress, singer "
+    },
+    {
+      "step_number": 3,
+      "thought": "No thought provided",
+      "action": "finish[The actress who portrayed Corliss Archer in \"Kiss and Tell\" is not known for holding a government position.]",
+      "action_type": "finish",
+      "observation": "Finished with answer: The actress who portrayed Corliss Archer in \"Kiss and Tell\" is not known for holding a government position."
+    }
+  ],
+  "final_answer": "The actress who portrayed Corliss Archer in \"Kiss and Tell\" is not known for holding a government position.",
+  "success": true,
+  "total_steps": 3,
+  "verification_label": "ABSTAIN",
+  "verification_confidence": 0.0,
+  "abstained": true,
+  "num_retrieved_passages": 20,
+  "retrieved_passages": [
+    {
+      "doc_id": 700458,
+      "title": "A Kiss for Corliss",
+      "text": "A Kiss for Corliss is a 1949 American comedy film directed by Richard Wallace and written by Howard Dimsdale.",
+      "score": 5.424652099609375,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 700461,
+      "title": "A Kiss for Corliss",
+      "text": " \"A Kiss for Corliss\" was retitled \"Almost a Bride\" before release and this title appears in the title sequence.",
+      "score": 2.0691282749176025,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 700460,
+      "title": "A Kiss for Corliss",
+      "text": " It is a sequel to the 1945 film \"Kiss and Tell\".",
+      "score": -0.20137205719947815,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 89450,
+      "title": "Lena Kundera and Bianca Montgomery",
+      "text": " The characters are the first to share a same-sex kiss in American soap opera history.",
+      "score": -6.541585922241211,
+      "sentence_idx": 4
+    },
+    {
+      "doc_id": 487389,
+      "title": "Tell 'Em",
+      "text": "\"Tell 'Em\" is a song by American music duo Sleigh Bells from their debut album \"Treats\".",
+      "score": -7.739162921905518,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 231124,
+      "title": "Lesbian kiss episode",
+      "text": " Subsequent television series included an episode in which a seemingly heterosexual female character engages in a kiss with a possibly lesbian or bisexual character.",
+      "score": -9.116104125976562,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 299283,
+      "title": "Commonwealth (Patchett novel)",
+      "text": " The novel begins with an illicit kiss that leads to an affair that destroys two marriages and creates a reluctantly blended family.",
+      "score": -9.744180679321289,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 198852,
+      "title": "The Christmas Lunch Incident",
+      "text": " The episode was written by regular writers Richard Curtis and Paul Mayhew-Archer.",
+      "score": -9.791426658630371,
+      "sentence_idx": 4
+    },
+    {
+      "doc_id": 586578,
+      "title": "Barbara Ann",
+      "text": "\" with the B-side \"Girl Don't Tell Me\".",
+      "score": -9.801446914672852,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 549117,
+      "title": "Don't Tell Alfred",
+      "text": "Don't Tell Alfred is a novel by Nancy Mitford, first published in 1960 by Hamish Hamilton.",
+      "score": -10.125078201293945,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 89446,
+      "title": "Lena Kundera and Bianca Montgomery",
+      "text": "Lena Kundera and Bianca Montgomery are fictional characters from the American daytime drama \"All My Children\".",
+      "score": 8.013712882995605,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 176440,
+      "title": "Ludvík Kundera",
+      "text": "Ludvík Kundera (22 March 1920 – 17 August 2010) was a Czech writer, translator, poet, playwright, editor and literary historian.",
+      "score": 5.081737995147705,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 797614,
+      "title": "Lena T. Hansson",
+      "text": "Lena Teresia Hansson (born 18 May 1955) is a Swedish actress.",
+      "score": 1.4640370607376099,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 419918,
+      "title": "Lena Hall",
+      "text": "Lena Hall (Celina Consuela Gabriella Carvajal) (born January 30, 1980) is an American actress, singer and songwriter.",
+      "score": 1.1415828466415405,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 696450,
+      "title": "Lena Olin",
+      "text": "Lena Maria Jonna Olin (born 22 March 1955) is a Swedish actress.",
+      "score": 0.8411813378334045,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 103490,
+      "title": "Mila Kunis",
+      "text": "Milena Markovna \"Mila\" Kunis ( ; born August 14, 1983) is an American actress.",
+      "score": 0.21492990851402283,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 89448,
+      "title": "Lena Kundera and Bianca Montgomery",
+      "text": " Lena was portrayed by Olga Sosnovska, and Bianca was portrayed by Eden Riegel.",
+      "score": 0.13989391922950745,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 108725,
+      "title": "Shystie",
+      "text": " She is also the leading actress in the television series \"Dubplate Drama\".",
+      "score": -0.2754810154438019,
+      "sentence_idx": 4
+    },
+    {
+      "doc_id": 763044,
+      "title": "Shystie",
+      "text": " She is also the leading actress in the television series \"Dubplate Drama\".",
+      "score": -0.2754810154438019,
+      "sentence_idx": 4
+    },
+    {
+      "doc_id": 382781,
+      "title": "Elissa Mielke",
+      "text": " She is also an experienced actor.",
+      "score": -1.160639762878418,
+      "sentence_idx": 1
+    }
+  ]
+}

@@ -1,0 +1,260 @@
+{
+  "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "I need to find information about a science fantasy young adult series with a first-person narrative and companion books.",
+      "action": "search[science fantasy young adult series first person companion books]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Oh. My. Gods.:  is a 2008 young adult fantasy novel by Tera Lynn Childs.\n[3] Oh. My. Gods.:  is a 2008 young adult fantasy novel by Tera Lynn Childs.\n[4] All I Need Trilogy:  A Canadian young adult urban fantasy series set in Vancouver, Canada and written by self-published author R"
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find more information about the science fantasy young adult series with a first-person narrative and companion books, specifically looking for the set of companion books narrating the stories of enslaved worlds and alien species.",
+      "action": "search[science fantasy young adult series first person companion books enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Oh. My. Gods.:  is a 2008 young adult fantasy novel by Tera Lynn Childs.\n[3] Oh. My. Gods.:  is a 2008 young adult fantasy novel by Tera Lynn Childs.\n[4] All I Need Trilogy:  A Canadian young adult urban fantasy series set in Vancouver, Canada and written by self-published author R"
+    },
+    {
+      "step_number": 3,
+      "thought": "I need to find more information about the specific set of companion books narrating the stories of enslaved worlds and alien species in the science fantasy young adult series with a first-person narrative.",
+      "action": "search[Animorphs companion books enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Michael Grant (author, born 1954):  Together they have written the \"Animorphs\" and the \"Everworld\" book series, as well as the \"Making Out\" book series.\n[3] The Unknown (novel): The Unknown is the 14th book in the Animorphs series, written by K.A. Applegate.\n[4] The Attack (novel):"
+    },
+    {
+      "step_number": 4,
+      "thought": "I need to find more information about the companion books narrating the stories of enslaved worlds and alien species in the Animorphs series.",
+      "action": "lookup[text]=\"enslaved worlds alien species\" [Animorphs]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 5,
+      "thought": "Since no matches were found for \"enslaved worlds alien species\" in the retrieved passages, I need to re-examine my previous search results and consider alternative approaches to find the specific set of companion books narrating the stories of enslaved worlds and alien species in the Animorphs series.",
+      "action": "lookup[text]=\"alien species\" [Animorphs]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 6,
+      "thought": "I need to re-examine my previous search results and consider alternative approaches to find the specific set of companion books narrating the stories of enslaved worlds and alien species in the Animorphs series. Perhaps I should look for books that specifically mention \"enslaved worlds\" or \"alien species\" in their summaries or titles.",
+      "action": "lookup[text]=\"enslaved worlds\" [Animorphs]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 7,
+      "thought": "I need to re-evaluate my search strategy and consider alternative approaches to find the specific set of companion books narrating the stories of enslaved worlds and alien species in the Animorphs series.",
+      "action": "search[Animorphs companion books enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Michael Grant (author, born 1954):  Together they have written the \"Animorphs\" and the \"Everworld\" book series, as well as the \"Making Out\" book series.\n[3] The Unknown (novel): The Unknown is the 14th book in the Animorphs series, written by K.A. Applegate.\n[4] The Attack (novel):"
+    },
+    {
+      "step_number": 8,
+      "thought": "I need to re-evaluate my search strategy and consider alternative approaches to find the specific set of companion books narrating the stories of enslaved worlds and alien species in the Animorphs series.",
+      "action": "lookup[text]=\"enslaved worlds\" [Animorphs]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 9,
+      "thought": "I need to re-evaluate my search strategy and consider alternative approaches to find the specific set of companion books narrating the stories of enslaved worlds and alien species in the Animorphs series. Perhaps I should look for books that specifically mention \"enslaved worlds\" or \"alien species\" in their summaries or titles.",
+      "action": "lookup[text]=\"alien species\" [Animorphs]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 10,
+      "thought": "Since no matches were found for the specific search terms, I need to re-examine my previous search results and consider alternative approaches to find the specific set of companion books narrating the stories of enslaved worlds and alien species in the Animorphs series.",
+      "action": "search[Animorphs books with enslaved worlds or alien species]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] The Unknown (novel): The Unknown is the 14th book in the Animorphs series, written by K.A. Applegate.\n[3] The Attack (novel): The Attack is the 26th book in the Animorphs series, written by K.A. Applegate.\n[4] The Solution (novel): The Solution is the 22nd book in the Animorphs ser"
+    }
+  ],
+  "final_answer": "Unable to determine answer",
+  "success": false,
+  "total_steps": 10,
+  "verification_label": null,
+  "verification_confidence": null,
+  "abstained": false,
+  "num_retrieved_passages": 25,
+  "retrieved_passages": [
+    {
+      "doc_id": 77892,
+      "title": "Animorphs",
+      "text": "Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.",
+      "score": 5.7044148445129395,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 601123,
+      "title": "Oh. My. Gods.",
+      "text": " is a 2008 young adult fantasy novel by Tera Lynn Childs.",
+      "score": 0.3858387768268585,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 511443,
+      "title": "Oh. My. Gods.",
+      "text": " is a 2008 young adult fantasy novel by Tera Lynn Childs.",
+      "score": 0.3858387768268585,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 744010,
+      "title": "All I Need Trilogy",
+      "text": " A Canadian young adult urban fantasy series set in Vancouver, Canada and written by self-published author Rebecca Carrigan.",
+      "score": -0.6294756531715393,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 129092,
+      "title": "The Last Star (novel)",
+      "text": "The Last Star is a young adult science fiction novel written by American author Rick Yancey.",
+      "score": -1.2925108671188354,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 428739,
+      "title": "Bruce Coville's Shapeshifters",
+      "text": " Both series include stories by award-winning fantasy and science-fiction authors such as Jane Yolen and Ray Bradbury, as well as other supernatural and extraterrestrial stories from a broad range of other writers.",
+      "score": -2.4238998889923096,
+      "sentence_idx": 6
+    },
+    {
+      "doc_id": 25700,
+      "title": "Warwick Todd",
+      "text": " The first 3 books in the series were Australian bestsellers.",
+      "score": -3.368062973022461,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 421500,
+      "title": "Larklight",
+      "text": " is a young adult novel by author Philip Reeve.",
+      "score": -3.585728645324707,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 441471,
+      "title": "Timothy Hallinan",
+      "text": " The first book in the series is \"A Nail Through the Heart\" (William Morrow).",
+      "score": -3.616769790649414,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 53551,
+      "title": "Alice-Miranda",
+      "text": " \"Alice-Miranda At School\" is the first book in the series and was published in 2010.",
+      "score": -3.6783692836761475,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 576499,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -6.343784332275391,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 574350,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -6.343784332275391,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 98343,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -6.343784332275391,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 130547,
+      "title": "FTL:2448",
+      "text": " Book One covered character creation, alien races, combat, equipment, and some scenarios.",
+      "score": -6.705986976623535,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 409262,
+      "title": "Brute Force (video game)",
+      "text": " The story is of a science-fiction setting where humans spread throughout the galaxy and tension arises with the threat of a hostile alien race that appears.",
+      "score": -6.840349197387695,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 222986,
+      "title": "Michael Grant (author, born 1954)",
+      "text": " Together they have written the \"Animorphs\" and the \"Everworld\" book series, as well as the \"Making Out\" book series.",
+      "score": 0.11592461168766022,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 77882,
+      "title": "The Unknown (novel)",
+      "text": "The Unknown is the 14th book in the Animorphs series, written by K.A. Applegate.",
+      "score": -0.657093346118927,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 127668,
+      "title": "The Attack (novel)",
+      "text": "The Attack is the 26th book in the Animorphs series, written by K.A. Applegate.",
+      "score": -0.895392119884491,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 776566,
+      "title": "K. A. Applegate",
+      "text": "Katherine Alice Applegate (born October 9, 1956 in Ann Arbor, Michigan) is an American young adult and children's fiction writer, best known as the author of the \"Animorphs\", \"Remnants\", \"Everworld\", and other book series.",
+      "score": -1.1614205837249756,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 222994,
+      "title": "K. A. Applegate",
+      "text": "Katherine Alice Applegate (born October 9, 1956 in Ann Arbor, Michigan) is an American young adult and children's fiction writer, best known as the author of the \"Animorphs\", \"Remnants\", \"Everworld\", and other book series.",
+      "score": -1.1614205837249756,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 53560,
+      "title": "K. A. Applegate",
+      "text": "Katherine Alice Applegate (born October 9, 1956 in Ann Arbor, Michigan) is an American young adult and children's fiction writer, best known as the author of the \"Animorphs\", \"Remnants\", \"Everworld\", and other book series.",
+      "score": -1.1614205837249756,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 136863,
+      "title": "The Solution (novel)",
+      "text": "The Solution is the 22nd book in the Animorphs series, written by K.A. Applegate.",
+      "score": -1.1820049285888672,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 674877,
+      "title": "Michael Tellinger",
+      "text": " In his 2005 book Slave Species of god, Tellinger casts an alternative spin on human origins by combining diverse areas of research, claiming that humanity did not evolve out of apes, but were cloned by a group of beings that are collectively called the Anuna gods (ANUNNAKI) in the Sumerian clay tablets.",
+      "score": -1.4885344505310059,
+      "sentence_idx": 8
+    },
+    {
+      "doc_id": 127669,
+      "title": "The Attack (novel)",
+      "text": " It has the distinction of being the last book in the series written by Applegate on a regular schedule; with \"The Separation\", the final two books in the regular series; \"The Answer\" and \"The Beginning\", two Megamorphs books; \"Elfangor's Secret\" and \"Back to Before\", and the chronicles; \"Visser\", and \"The Ellimist Chronicles\" being the only other Animorphs related books written by her after this was published.",
+      "score": -2.6069464683532715,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 746560,
+      "title": "Dessa Rose",
+      "text": " The book is a neo-slave narrative, incorporating many elements of traditional slave narratives.",
+      "score": -5.230700492858887,
+      "sentence_idx": 1
+    }
+  ]
+}

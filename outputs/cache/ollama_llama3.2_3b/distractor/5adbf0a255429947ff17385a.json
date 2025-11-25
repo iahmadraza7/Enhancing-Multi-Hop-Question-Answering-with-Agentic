@@ -1,0 +1,330 @@
+{
+  "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "I need to find information about the Laleli Mosque and Esma Sultan Mansion to see if they are located in the same area.",
+      "action": "search[Laleli Mosque location]",
+      "action_type": "search",
+      "observation": "[1] Firuz Agha Mosque:  The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.\n[2] Iranian Mosque, Bur Dubai: The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.\n[3] Küçük Mecidiye Mosque:  The mosque is located on the Çırağan Street near the"
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find information about the Esma Sultan Mansion to see if it is located in the same area as the Laleli Mosque.",
+      "action": "search[Esma Sultan Mansion location]",
+      "action_type": "search",
+      "observation": "[1] Wall of Jericho:  It is built of undressed stones and is located at the archaeological mound known as Tell es-Sultan, in the city of Jericho on the West Bank.\n[2] House of Wonders:  It is located between the Old Fort and the Palace Museum (and former Sultan's Palace).\n[3] Mihrimah Sultan Mosque (Edirnekapı): The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.\n[4] Sultan A"
+    },
+    {
+      "step_number": 3,
+      "thought": "I need to find information about the location of both the Laleli Mosque and Esma Sultan Mansion to see if they are in the same area.",
+      "action": "search[Esma Sultan Mansion location]",
+      "action_type": "search",
+      "observation": "[1] Wall of Jericho:  It is built of undressed stones and is located at the archaeological mound known as Tell es-Sultan, in the city of Jericho on the West Bank.\n[2] House of Wonders:  It is located between the Old Fort and the Palace Museum (and former Sultan's Palace).\n[3] Mihrimah Sultan Mosque (Edirnekapı): The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.\n[4] Sultan A"
+    },
+    {
+      "step_number": 4,
+      "thought": "I need to find information about the location of both the Laleli Mosque and Esma Sultan Mansion to see if they are in the same area.",
+      "action": "search[Esma Sultan Mansion location]",
+      "action_type": "search",
+      "observation": "[1] Wall of Jericho:  It is built of undressed stones and is located at the archaeological mound known as Tell es-Sultan, in the city of Jericho on the West Bank.\n[2] House of Wonders:  It is located between the Old Fort and the Palace Museum (and former Sultan's Palace).\n[3] Mihrimah Sultan Mosque (Edirnekapı): The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.\n[4] Sultan A"
+    },
+    {
+      "step_number": 5,
+      "thought": "I need to find information about the location of both the Laleli Mosque and Esma Sultan Mansion to see if they are in the same area.",
+      "action": "search[Esma Sultan Mansion location Istanbul]",
+      "action_type": "search",
+      "observation": "[1] Mihrimah Sultan Mosque (Edirnekapı): The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.\n[2] Maslak Palace: Maslak Palace is a former imperial Ottoman palace located in Istanbul, Turkey.\n[3] Aynalıkavak Palace: Aynalıkavak Palace (Turkish: \"Aynalıkavak Kasrı\" ) is a former Ottoman palace located in the Hasköy neighborhood of Beyoğlu district in Istanbul, Turkey.\n[4] Aynal"
+    },
+    {
+      "step_number": 6,
+      "thought": "I need to find information about the location of both the Laleli Mosque and Esma Sultan Mansion to see if they are in the same area.",
+      "action": "lookup[location] [Mihrimah Sultan Mosque (Edirnekapı) Maslak Palace Aynalıkavak Palace]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 7,
+      "thought": "I need to find information about the location of both the Laleli Mosque and Esma Sultan Mansion to see if they are in the same area.",
+      "action": "search[Laleli Mosque location Istanbul]",
+      "action_type": "search",
+      "observation": "[1] Bayezid II Mosque: The Bayezid II Mosque (Turkish: \"Beyazıt Camii, Bayezid Camii\" ) is an Ottoman imperial mosque located in the Beyazıt Square area of Istanbul, Turkey, near the ruins of the Forum of Theodosius of ancient Constantinople.\n[2] Bayezid II Mosque: The Bayezid II Mosque (Turkish: \"Beyazıt Camii, Bayezid Camii\" ) is an Ottoman imperial mosque located in the Beyazıt Square area of Istanbul, Turkey, near the ruins of the Forum of Theodosius of ancient Constantinople.\n[3] Mihrimah S"
+    },
+    {
+      "step_number": 8,
+      "thought": "I need to find information about the location of both the Laleli Mosque and Esma Sultan Mansion to see if they are in the same area.",
+      "action": "lookup[location] [Laleli Mosque Maslak Palace Aynalıkavak Palace]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 9,
+      "thought": "I need to find information about the location of both the Laleli Mosque and Esma Sultan Mansion to see if they are in the same area.",
+      "action": "search[Esma Sultan Mansion location Istanbul Bayezid II Mosque]",
+      "action_type": "search",
+      "observation": "[1] Bayezid II Mosque: The Bayezid II Mosque (Turkish: \"Beyazıt Camii, Bayezid Camii\" ) is an Ottoman imperial mosque located in the Beyazıt Square area of Istanbul, Turkey, near the ruins of the Forum of Theodosius of ancient Constantinople.\n[2] Bayezid II Mosque: The Bayezid II Mosque (Turkish: \"Beyazıt Camii, Bayezid Camii\" ) is an Ottoman imperial mosque located in the Beyazıt Square area of Istanbul, Turkey, near the ruins of the Forum of Theodosius of ancient Constantinople.\n[3] Complex of"
+    },
+    {
+      "step_number": 10,
+      "thought": "No thought provided",
+      "action": "search[Esma Sultan Mansion location Istanbul]",
+      "action_type": "search",
+      "observation": "[1] Mihrimah Sultan Mosque (Edirnekapı): The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.\n[2] Maslak Palace: Maslak Palace is a former imperial Ottoman palace located in Istanbul, Turkey.\n[3] Aynalıkavak Palace: Aynalıkavak Palace (Turkish: \"Aynalıkavak Kasrı\" ) is a former Ottoman palace located in the Hasköy neighborhood of Beyoğlu district in Istanbul, Turkey.\n[4] Aynal"
+    }
+  ],
+  "final_answer": "Unable to determine answer",
+  "success": false,
+  "total_steps": 10,
+  "verification_label": null,
+  "verification_confidence": null,
+  "abstained": false,
+  "num_retrieved_passages": 35,
+  "retrieved_passages": [
+    {
+      "doc_id": 38166,
+      "title": "Firuz Agha Mosque",
+      "text": " The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.",
+      "score": 0.39308443665504456,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 138067,
+      "title": "Iranian Mosque, Bur Dubai",
+      "text": "The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.",
+      "score": -0.27994346618652344,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 773927,
+      "title": "Küçük Mecidiye Mosque",
+      "text": " The mosque is located on the Çırağan Street near the entrance to the Yıldız Park.",
+      "score": -0.2902209758758545,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 638031,
+      "title": "Küçük Mecidiye Mosque",
+      "text": " The mosque is located on the Çırağan Street near the entrance to the Yıldız Park.",
+      "score": -0.2902209758758545,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 104147,
+      "title": "As Syakirin Mosque",
+      "text": " The mosque is situated near the Suria KLCC shopping centre and the Petronas Twin Towers, the tallest twin towers in the world.",
+      "score": -0.3100512623786926,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 708853,
+      "title": "Nusretiye Mosque",
+      "text": "Nusretiye Mosque is an ornate mosque located in Tophane district of Beyoğlu, Istanbul, Turkey.",
+      "score": -0.7976329922676086,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 503623,
+      "title": "Grand Jamia Mosque, Lahore",
+      "text": "Grand Jamia Mosque Lahore is a mosque located in Bahria Town, Lahore, Pakistan.",
+      "score": -0.9570498466491699,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 503626,
+      "title": "Manchester Central Mosque",
+      "text": " Sometimes referred to as Jamia Mosque, it is situated in the middle of Victoria Park, Manchester close to the Curry Mile.",
+      "score": -1.2571403980255127,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 607163,
+      "title": "Mihrimah Sultan Mosque (Edirnekapı)",
+      "text": "The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.",
+      "score": -1.5142645835876465,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 441158,
+      "title": "Gazi Atik Ali Pasha Mosque",
+      "text": "The Gazi Atik Ali Pasha Mosque (Turkish: \"Gazi Atik Ali Paşa Camii\" ) is an old Ottoman mosque located in the Çemberlitaş neighbourhood of the Fatih district in Istanbul, Turkey.",
+      "score": -1.589510440826416,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 114650,
+      "title": "Wall of Jericho",
+      "text": " It is built of undressed stones and is located at the archaeological mound known as Tell es-Sultan, in the city of Jericho on the West Bank.",
+      "score": 3.4390032291412354,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 691009,
+      "title": "House of Wonders",
+      "text": " It is located between the Old Fort and the Palace Museum (and former Sultan's Palace).",
+      "score": 1.123118281364441,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 183440,
+      "title": "Sultan Amir Ahmad Bathhouse",
+      "text": "Sultan Amir Ahmad Bathhouse (Persian: حمام سلطان امیر احمد‎ ‎ , Hammam-e Sultan Amir Ahmad), also known as the Qasemi Bathhouse, is a traditional Iranian public bathhouse in Kashan, Iran.",
+      "score": -1.9279693365097046,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 549244,
+      "title": "Brunei River",
+      "text": " The Istana Nurul Iman, the official residence of the Sultan of Brunei, stands on its banks.",
+      "score": -2.475862979888916,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 32325,
+      "title": "Sultan Ahmed Mosque",
+      "text": "The Sultan Ahmed Mosque or Sultan Ahmet Mosque (Turkish: \"Sultan Ahmet Camii\" ) is a historic mosque located in Istanbul, Turkey.",
+      "score": -2.604285717010498,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 607177,
+      "title": "Sultan Ahmed Mosque",
+      "text": "The Sultan Ahmed Mosque or Sultan Ahmet Mosque (Turkish: \"Sultan Ahmet Camii\" ) is a historic mosque located in Istanbul, Turkey.",
+      "score": -2.604285717010498,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 210856,
+      "title": "Fethi Paşa Korusu",
+      "text": " It is located between Kuzguncuk and Sultantepe neighborhoods in district Üsküdar on the",
+      "score": -2.6417927742004395,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 677416,
+      "title": "Esek Hopkins House",
+      "text": "The Esek Hopkins House is an historic home on 97 Admiral Street (just off Route 146) on the north side of Providence, Rhode Island.",
+      "score": -2.8051095008850098,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 691010,
+      "title": "House of Wonders",
+      "text": " It is one of six palaces built by Barghash bin Said, second Sultan of Zanzibar, and it is said to be located on the site of the 17th-century palace of Zanzibari queen Fatuma.",
+      "score": -2.883106231689453,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 721511,
+      "title": "Maslak Palace",
+      "text": "Maslak Palace is a former imperial Ottoman palace located in Istanbul, Turkey.",
+      "score": 1.8151966333389282,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 721483,
+      "title": "Aynalıkavak Palace",
+      "text": "Aynalıkavak Palace (Turkish: \"Aynalıkavak Kasrı\" ) is a former Ottoman palace located in the Hasköy neighborhood of Beyoğlu district in Istanbul, Turkey.",
+      "score": 1.8072865009307861,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 741135,
+      "title": "Aynalıkavak Palace",
+      "text": "Aynalıkavak Palace (Turkish: \"Aynalıkavak Kasrı\" ) is a former Ottoman palace located in the Hasköy neighborhood of Beyoğlu district in Istanbul, Turkey.",
+      "score": 1.8072865009307861,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 607174,
+      "title": "Mihrimah Sultan Mosque (Üsküdar)",
+      "text": "The Mihrimah Sultan Mosque (Iskele Mosque, Jetty Mosque, Üsküdar Quay Mosque, Turkish: \"Mihrimah Sultan Camii, İskele Camii\" ) is an Ottoman mosque located in the historic center of the Üsküdar municipality in Istanbul, Turkey.",
+      "score": 1.5298632383346558,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 721508,
+      "title": "Ihlamur Palace",
+      "text": "Ihlamur Palace (Turkish: \"Ihlamur Kasrı\" ), is a former imperial Ottoman summer palace located in Istanbul, Turkey.",
+      "score": 0.9749115705490112,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 441161,
+      "title": "Pertevniyal Valide Sultan Mosque",
+      "text": "The Pertevniyal Valide Sultan Mosque, also known as the Aksaray Valide Mosque (Turkish: \"Pertevniyal Valide Sultan Camii, Aksaray Valide Sultan Camii\" ), is an Ottoman imperial mosque in Istanbul, Turkey.",
+      "score": -0.09175978600978851,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 607183,
+      "title": "Pertevniyal Valide Sultan Mosque",
+      "text": "The Pertevniyal Valide Sultan Mosque, also known as the Aksaray Valide Mosque (Turkish: \"Pertevniyal Valide Sultan Camii, Aksaray Valide Sultan Camii\" ), is an Ottoman imperial mosque in Istanbul, Turkey.",
+      "score": -0.09175978600978851,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 38157,
+      "title": "Bayezid II Mosque",
+      "text": "The Bayezid II Mosque (Turkish: \"Beyazıt Camii, Bayezid Camii\" ) is an Ottoman imperial mosque located in the Beyazıt Square area of Istanbul, Turkey, near the ruins of the Forum of Theodosius of ancient Constantinople.",
+      "score": 4.573652267456055,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 302211,
+      "title": "Bayezid II Mosque",
+      "text": "The Bayezid II Mosque (Turkish: \"Beyazıt Camii, Bayezid Camii\" ) is an Ottoman imperial mosque located in the Beyazıt Square area of Istanbul, Turkey, near the ruins of the Forum of Theodosius of ancient Constantinople.",
+      "score": 4.573652267456055,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 607164,
+      "title": "Mihrimah Sultan Mosque (Edirnekapı)",
+      "text": " Located on the peak of the Sixth Hill near the highest point of the city, the mosque is a prominent landmark in Istanbul.",
+      "score": 4.374692916870117,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 441170,
+      "title": "Vasat Atik Ali Pasha Mosque",
+      "text": "Vasat Atik Ali Pasha Mosque (Turkish: \"Vasat Atik Ali Paşa Camii\" ), also known as Zincirlikuyu Mosque (Turkish: \"Zincirlikuyu Camii\" ) or Karagümrük Mosque, is an Ottoman mosque located in the Karagümrük neighbourhood of the Fatih district in Istanbul, Turkey, on Fevzipaşa Street.",
+      "score": 3.747904062271118,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 752938,
+      "title": "Sinan Pasha Mosque (Istanbul)",
+      "text": "The Sinan Pasha Mosque (Turkish: \"Sinan Paşa Camii\" ) is an Ottoman mosque located in a densely populated district of Beşiktaş, in Istanbul, Turkey.",
+      "score": 3.4720308780670166,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 302219,
+      "title": "Complex of Sultan Bayezid II Health Museum",
+      "text": "The Complex of Sultan Bayezid II Health Museum (Turkish: \"Sultan II Bayezid Külliyesi Sağlık Müzesi\" ) is a hospital museum of Trakya University within the Complex of Sultan Bayezid II located in Edirne, Turkey.",
+      "score": 4.89204216003418,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 302209,
+      "title": "Bayezid II Mosque (Amasya)",
+      "text": "Bayezid II Mosque (Amasya) is a historical 15th century Mosque in Amasya, Turkey.",
+      "score": 4.595119476318359,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 125304,
+      "title": "Pertevniyal Valide Sultan Mosque",
+      "text": "The Pertevniyal Valide Sultan Mosque, also known as the Aksaray Valide Mosque (Turkish: \"Pertevniyal Valide Sultan Camii, Aksaray Valide Sultan Camii\" ), is an Ottoman imperial mosque in Istanbul, Turkey.",
+      "score": 2.4214658737182617,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 210858,
+      "title": "Pertevniyal Valide Sultan Mosque",
+      "text": "The Pertevniyal Valide Sultan Mosque, also known as the Aksaray Valide Mosque (Turkish: \"Pertevniyal Valide Sultan Camii, Aksaray Valide Sultan Camii\" ), is an Ottoman imperial mosque in Istanbul, Turkey.",
+      "score": 2.4214658737182617,
+      "sentence_idx": 0
+    }
+  ]
+}

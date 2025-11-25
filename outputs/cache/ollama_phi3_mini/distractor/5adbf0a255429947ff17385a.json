@@ -1,0 +1,176 @@
+{
+  "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "No thought provided",
+      "action": "search[Laleli Mosque location]",
+      "action_type": "search",
+      "observation": "[1] Firuz Agha Mosque:  The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.\n[2] Iranian Mosque, Bur Dubai: The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.\n[3] Küçük Mecidiye Mosque:  The mosque is located on the Çırağan Street near the"
+    },
+    {
+      "step_number": 2,
+      "thought": "No thought provided",
+      "action": "search[Esma Sultan Mansion]",
+      "action_type": "search",
+      "observation": "[1] Sultan Amir Ahmad Bathhouse: Sultan Amir Ahmad Bathhouse (Persian: حمام سلطان امیر احمد‎ ‎ , Hammam-e Sultan Amir Ahmad), also known as the Qasemi Bathhouse, is a traditional Iranian public bathhouse in Kashan, Iran.\n[2] House of Wonders:  It is located between the Old Fort and the Palace Museum (and former Sultan's Palace).\n[3] Brunei River:  The Istana Nurul Iman, the official residence of the Sultan of Brunei, stands on its banks.\n[4] Behice Sultan: Behice Sultan (26 August 1848, Old Çıra"
+    },
+    {
+      "step_number": 3,
+      "thought": "No thought provided",
+      "action": "finish[Based on available data from Wikipedia, Laleli Mosque and Esma Sultan Mansion are not located in the same neighborhood as one is situated in Istanbul, Turkey while the latter seems associated with Brunei.]",
+      "action_type": "finish",
+      "observation": "Finished with answer: Based on available data from Wikipedia, Laleli Mosque and Esma Sultan Mansion are not located in the same neighborhood as one is situated in Istanbul, Turkey while the latter seems associated with Brunei."
+    }
+  ],
+  "final_answer": "Based on available data from Wikipedia, Laleli Mosque and Esma Sultan Mansion are not located in the same neighborhood as one is situated in Istanbul, Turkey while the latter seems associated with Brunei.",
+  "success": true,
+  "total_steps": 3,
+  "verification_label": "ABSTAIN",
+  "verification_confidence": 0.0,
+  "abstained": true,
+  "num_retrieved_passages": 20,
+  "retrieved_passages": [
+    {
+      "doc_id": 38166,
+      "title": "Firuz Agha Mosque",
+      "text": " The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.",
+      "score": 0.39308443665504456,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 138067,
+      "title": "Iranian Mosque, Bur Dubai",
+      "text": "The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.",
+      "score": -0.27994346618652344,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 773927,
+      "title": "Küçük Mecidiye Mosque",
+      "text": " The mosque is located on the Çırağan Street near the entrance to the Yıldız Park.",
+      "score": -0.2902209758758545,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 638031,
+      "title": "Küçük Mecidiye Mosque",
+      "text": " The mosque is located on the Çırağan Street near the entrance to the Yıldız Park.",
+      "score": -0.2902209758758545,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 104147,
+      "title": "As Syakirin Mosque",
+      "text": " The mosque is situated near the Suria KLCC shopping centre and the Petronas Twin Towers, the tallest twin towers in the world.",
+      "score": -0.3100512623786926,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 708853,
+      "title": "Nusretiye Mosque",
+      "text": "Nusretiye Mosque is an ornate mosque located in Tophane district of Beyoğlu, Istanbul, Turkey.",
+      "score": -0.7976329922676086,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 503623,
+      "title": "Grand Jamia Mosque, Lahore",
+      "text": "Grand Jamia Mosque Lahore is a mosque located in Bahria Town, Lahore, Pakistan.",
+      "score": -0.9570498466491699,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 503626,
+      "title": "Manchester Central Mosque",
+      "text": " Sometimes referred to as Jamia Mosque, it is situated in the middle of Victoria Park, Manchester close to the Curry Mile.",
+      "score": -1.2571403980255127,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 607163,
+      "title": "Mihrimah Sultan Mosque (Edirnekapı)",
+      "text": "The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.",
+      "score": -1.5142645835876465,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 441158,
+      "title": "Gazi Atik Ali Pasha Mosque",
+      "text": "The Gazi Atik Ali Pasha Mosque (Turkish: \"Gazi Atik Ali Paşa Camii\" ) is an old Ottoman mosque located in the Çemberlitaş neighbourhood of the Fatih district in Istanbul, Turkey.",
+      "score": -1.589510440826416,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 183440,
+      "title": "Sultan Amir Ahmad Bathhouse",
+      "text": "Sultan Amir Ahmad Bathhouse (Persian: حمام سلطان امیر احمد‎ ‎ , Hammam-e Sultan Amir Ahmad), also known as the Qasemi Bathhouse, is a traditional Iranian public bathhouse in Kashan, Iran.",
+      "score": -1.4813005924224854,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 691009,
+      "title": "House of Wonders",
+      "text": " It is located between the Old Fort and the Palace Museum (and former Sultan's Palace).",
+      "score": -1.7777559757232666,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 549244,
+      "title": "Brunei River",
+      "text": " The Istana Nurul Iman, the official residence of the Sultan of Brunei, stands on its banks.",
+      "score": -2.134587049484253,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 773924,
+      "title": "Behice Sultan",
+      "text": "Behice Sultan (26 August 1848, Old Çırağan Palace, Istanbul – 21 December 1876) was an Ottoman princess, daughter of Sultan Abdülmecid I and his wife Nesrin Hanım.",
+      "score": -2.2849631309509277,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 638044,
+      "title": "Behice Sultan",
+      "text": "Behice Sultan (26 August 1848, Old Çırağan Palace, Istanbul – 21 December 1876) was an Ottoman princess, daughter of Sultan Abdülmecid I and his wife Nesrin Hanım.",
+      "score": -2.2849650382995605,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 4824,
+      "title": "Tiled Kiosk",
+      "text": " It was built by the Ottoman sultan Mehmed II as a pleasure palace or kiosk.",
+      "score": -2.9193010330200195,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 721512,
+      "title": "Maslak Palace",
+      "text": " It was constructed during the reign of Sultan Abdülaziz (1861-1876).",
+      "score": -3.425398826599121,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 721509,
+      "title": "Ihlamur Palace",
+      "text": " It was constructed during the reign of Sultan Abdülmecid I (1839-1860).",
+      "score": -3.5830633640289307,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 708855,
+      "title": "Nusretiye Mosque",
+      "text": " It was built in 1823-1826 by Sultan Mahmut II.",
+      "score": -3.9648098945617676,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 691010,
+      "title": "House of Wonders",
+      "text": " It is one of six palaces built by Barghash bin Said, second Sultan of Zanzibar, and it is said to be located on the site of the 17th-century palace of Zanzibari queen Fatuma.",
+      "score": -3.966540813446045,
+      "sentence_idx": 3
+    }
+  ]
+}

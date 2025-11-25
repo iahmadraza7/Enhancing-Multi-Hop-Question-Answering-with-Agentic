@@ -1,0 +1,10 @@
+{
+  "label_accuracy": 0.0,
+  "evidence_f1": 0.2,
+  "num_examples": 5,
+  "label_distribution": {
+    "SUPPORTS": 3,
+    "REFUTES": 1,
+    "NOT ENOUGH INFO": 1
+  }
+}

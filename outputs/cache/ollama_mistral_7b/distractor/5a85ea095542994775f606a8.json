@@ -1,0 +1,246 @@
+{
+  "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "No thought provided",
+      "action": "search[Science fantasy young adult series first person enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Oh. My. Gods.:  is a 2008 young adult fantasy novel by Tera Lynn Childs.\n[2] Oh. My. Gods.:  is a 2008 young adult fantasy novel by Tera Lynn Childs.\n[3] All I Need Trilogy:  A Canadian young adult urban fantasy series set in Vancouver, Canada and written by self-published author Rebecca Carrigan.\n[4] The Affair (Child novel):  This book is written in the first person.\n[5] The Affair (Child novel):  This book is written in the first person.\n[6] Brute Force (video game):  The story is of a sc"
+    },
+    {
+      "step_number": 2,
+      "thought": "No thought provided",
+      "action": "search[Science fantasy young adult series first person enslaved alien species companion books]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Oh. My. Gods.:  is a 2008 young adult fantasy novel by Tera Lynn Childs.\n[3] Oh. My. Gods.:  is a 2008 young adult fantasy novel by Tera Lynn Childs.\n[4] Time Slave: Time Slave is a 1975 hybrid of historical fiction and science fiction by John Norman.\n[5] FTL:2448:  Book One covere"
+    },
+    {
+      "step_number": 3,
+      "thought": "No thought provided",
+      "action": "lookup[enslaved] [Tales from the Animorphs]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 4,
+      "thought": "No thought provided",
+      "action": "lookup[Animorphs]",
+      "action_type": "lookup",
+      "observation": "Found matches:\n  1. Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic."
+    },
+    {
+      "step_number": 5,
+      "thought": "No thought provided",
+      "action": "finish",
+      "action_type": "invalid",
+      "observation": "Invalid action format: Invalid action format: finish. Please format as: Action: search[query] or Action: finish[answer]"
+    },
+    {
+      "step_number": 6,
+      "thought": "No thought provided",
+      "action": "search[companion books in Animorphs series focusing on enslaved worlds or alien species]",
+      "action_type": "search",
+      "observation": "[1] The Unknown (novel): The Unknown is the 14th book in the Animorphs series, written by K.A. Applegate.\n[2] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[3] The Solution (novel): The Solution is the 22nd book in the Animorphs series, written by K.A. Applegate.\n[4] The Attack (novel): The Attack is the 26th book in the Animorphs ser"
+    },
+    {
+      "step_number": 7,
+      "thought": "I found a potential match for the science fantasy young adult series that is told in first person and has companion books narrating the stories of enslaved worlds and alien species. The series is Animorphs, written by Katherine Applegate and Michael Grant. However, I need to confirm if there are any companion books specifically focusing on enslaved worlds or alien species.",
+      "action": "lookup[companion books in Animorphs series focusing on enslaved worlds or alien species]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 8,
+      "thought": "No thought provided",
+      "action": "finish[The science fantasy young adult series that is told in first person and has companion books narrating the stories of enslaved worlds and alien species could not be definitively identified based on the given information.]",
+      "action_type": "finish",
+      "observation": "Finished with answer: The science fantasy young adult series that is told in first person and has companion books narrating the stories of enslaved worlds and alien species could not be definitively identified based on the given information."
+    }
+  ],
+  "final_answer": "The science fantasy young adult series that is told in first person and has companion books narrating the stories of enslaved worlds and alien species could not be definitively identified based on the given information.",
+  "success": true,
+  "total_steps": 8,
+  "verification_label": "ABSTAIN",
+  "verification_confidence": 0.0,
+  "abstained": true,
+  "num_retrieved_passages": 25,
+  "retrieved_passages": [
+    {
+      "doc_id": 601123,
+      "title": "Oh. My. Gods.",
+      "text": " is a 2008 young adult fantasy novel by Tera Lynn Childs.",
+      "score": -3.491682291030884,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 511443,
+      "title": "Oh. My. Gods.",
+      "text": " is a 2008 young adult fantasy novel by Tera Lynn Childs.",
+      "score": -3.491682291030884,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 744010,
+      "title": "All I Need Trilogy",
+      "text": " A Canadian young adult urban fantasy series set in Vancouver, Canada and written by self-published author Rebecca Carrigan.",
+      "score": -4.078081130981445,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 14800,
+      "title": "The Affair (Child novel)",
+      "text": " This book is written in the first person.",
+      "score": -5.715614318847656,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 149078,
+      "title": "The Affair (Child novel)",
+      "text": " This book is written in the first person.",
+      "score": -5.715614318847656,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 409262,
+      "title": "Brute Force (video game)",
+      "text": " The story is of a science-fiction setting where humans spread throughout the galaxy and tension arises with the threat of a hostile alien race that appears.",
+      "score": -6.514542579650879,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 3164,
+      "title": "Time Slave",
+      "text": "Time Slave is a 1975 hybrid of historical fiction and science fiction by John Norman.",
+      "score": -6.785521030426025,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 411291,
+      "title": "The Deal (2015 novel)",
+      "text": " The novel is the first book in the author's New Adult series, Off Campus.",
+      "score": -6.853019714355469,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 744547,
+      "title": "The Race (Worldwar)",
+      "text": "The Race refers to the fictional alien invaders of Harry Turtledove's \"Worldwar\" tetralogy, \"Colonization\" trilogy and \"Homeward Bound\".",
+      "score": -7.432468891143799,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 574350,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -7.587841987609863,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 77892,
+      "title": "Animorphs",
+      "text": "Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.",
+      "score": 0.8671671748161316,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 130547,
+      "title": "FTL:2448",
+      "text": " Book One covered character creation, alien races, combat, equipment, and some scenarios.",
+      "score": -6.075090408325195,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 576499,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -6.112401008605957,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 98343,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -6.112401008605957,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 25700,
+      "title": "Warwick Todd",
+      "text": " The first 3 books in the series were Australian bestsellers.",
+      "score": -6.327644348144531,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 746560,
+      "title": "Dessa Rose",
+      "text": " The book is a neo-slave narrative, incorporating many elements of traditional slave narratives.",
+      "score": -6.794143199920654,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 77882,
+      "title": "The Unknown (novel)",
+      "text": "The Unknown is the 14th book in the Animorphs series, written by K.A. Applegate.",
+      "score": 1.7789175510406494,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 136863,
+      "title": "The Solution (novel)",
+      "text": "The Solution is the 22nd book in the Animorphs series, written by K.A. Applegate.",
+      "score": 1.1909761428833008,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 127668,
+      "title": "The Attack (novel)",
+      "text": "The Attack is the 26th book in the Animorphs series, written by K.A. Applegate.",
+      "score": 1.1170756816864014,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 127669,
+      "title": "The Attack (novel)",
+      "text": " It has the distinction of being the last book in the series written by Applegate on a regular schedule; with \"The Separation\", the final two books in the regular series; \"The Answer\" and \"The Beginning\", two Megamorphs books; \"Elfangor's Secret\" and \"Back to Before\", and the chronicles; \"Visser\", and \"The Ellimist Chronicles\" being the only other Animorphs related books written by her after this was published.",
+      "score": 0.9253179430961609,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 776566,
+      "title": "K. A. Applegate",
+      "text": "Katherine Alice Applegate (born October 9, 1956 in Ann Arbor, Michigan) is an American young adult and children's fiction writer, best known as the author of the \"Animorphs\", \"Remnants\", \"Everworld\", and other book series.",
+      "score": -0.12587279081344604,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 222994,
+      "title": "K. A. Applegate",
+      "text": "Katherine Alice Applegate (born October 9, 1956 in Ann Arbor, Michigan) is an American young adult and children's fiction writer, best known as the author of the \"Animorphs\", \"Remnants\", \"Everworld\", and other book series.",
+      "score": -0.12587279081344604,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 53560,
+      "title": "K. A. Applegate",
+      "text": "Katherine Alice Applegate (born October 9, 1956 in Ann Arbor, Michigan) is an American young adult and children's fiction writer, best known as the author of the \"Animorphs\", \"Remnants\", \"Everworld\", and other book series.",
+      "score": -0.12587279081344604,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 674877,
+      "title": "Michael Tellinger",
+      "text": " In his 2005 book Slave Species of god, Tellinger casts an alternative spin on human origins by combining diverse areas of research, claiming that humanity did not evolve out of apes, but were cloned by a group of beings that are collectively called the Anuna gods (ANUNNAKI) in the Sumerian clay tablets.",
+      "score": -2.0313467979431152,
+      "sentence_idx": 8
+    },
+    {
+      "doc_id": 437186,
+      "title": "The African Americans: Many Rivers to Cross",
+      "text": " The companion book to the series, \"The African Americans: Many Rivers to Cross\" (SmileyBooks, 2013), was co-authored by Gates and historian Donald Yacovone.",
+      "score": -3.6356618404388428,
+      "sentence_idx": 1
+    }
+  ]
+}

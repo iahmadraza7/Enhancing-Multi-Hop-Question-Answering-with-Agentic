@@ -1,0 +1,183 @@
+{
+  "question": "What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "No thought provided",
+      "action": "search[Corliss Archer actress]",
+      "action_type": "search",
+      "observation": "[1] Archer (TV series): Archer is an American adult animated spy sitcom created by Adam Reed for the FX network.\n[2] Lew Archer:  Archer is a private detective working in Southern California.\n[3] Narrow Margin:  The film stars Gene Hackman and Anne Archer.\n[4] Elissa Mielke:  She is also an experienced actor.\n[5] Eileen Brennan: Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.\n[6] Eileen Brennan: Verla Eileen Brennan (September 3, 1932"
+    },
+    {
+      "step_number": 2,
+      "thought": "No thought provided",
+      "action": "search[Eileen Brennan acting roles]",
+      "action_type": "search",
+      "observation": "[1] Eileen Brennan: Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.\n[2] Eileen Brennan: Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.\n[3] Eileen Brennan: Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.\n[4] Eileen Stevens:  Eileen is best known as the voice of Sherry Leblanc from \"Yugioh 5Ds\", and Belldandy in \""
+    },
+    {
+      "step_number": 3,
+      "thought": "No thought provided",
+      "action": "search[Eileen Brennan roles as Corliss Archer]",
+      "action_type": "search",
+      "observation": "[1] Eileen Brennan: Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.\n[2] Eileen Brennan: Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.\n[3] Eileen Brennan: Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.\n[4] Off the Rack:  The series stars Ed Asner and Eileen Brennan and was originally directed by Noam Pitlik.\n[5"
+    },
+    {
+      "step_number": 4,
+      "thought": "No thought provided",
+      "action": "finish[Eileen Brennan portrayed Corliss Archer in the film Kiss and Tell but there is no information suggesting she held a government position.]",
+      "action_type": "finish",
+      "observation": "Finished with answer: Eileen Brennan portrayed Corliss Archer in the film Kiss and Tell but there is no information suggesting she held a government position."
+    }
+  ],
+  "final_answer": "Eileen Brennan portrayed Corliss Archer in the film Kiss and Tell but there is no information suggesting she held a government position.",
+  "success": true,
+  "total_steps": 4,
+  "verification_label": "ABSTAIN",
+  "verification_confidence": 0.0,
+  "abstained": true,
+  "num_retrieved_passages": 20,
+  "retrieved_passages": [
+    {
+      "doc_id": 77695,
+      "title": "Archer (TV series)",
+      "text": "Archer is an American adult animated spy sitcom created by Adam Reed for the FX network.",
+      "score": -1.576444149017334,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 417441,
+      "title": "Lew Archer",
+      "text": " Archer is a private detective working in Southern California.",
+      "score": -1.8162087202072144,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 665783,
+      "title": "Narrow Margin",
+      "text": " The film stars Gene Hackman and Anne Archer.",
+      "score": -2.7666964530944824,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 382781,
+      "title": "Elissa Mielke",
+      "text": " She is also an experienced actor.",
+      "score": -3.1267342567443848,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 456103,
+      "title": "Eileen Brennan",
+      "text": "Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.",
+      "score": -3.2968852519989014,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 667533,
+      "title": "Eileen Brennan",
+      "text": "Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.",
+      "score": -3.2968852519989014,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 205295,
+      "title": "Eileen Brennan",
+      "text": "Verla Eileen Brennan (September 3, 1932 – July 28, 2013) was an American film, stage, and television actress.",
+      "score": -3.2968852519989014,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 484761,
+      "title": "Annie Corley",
+      "text": "Annie Corley (born 1952) is an American actress who has appeared in a wide variety of films and television shows since 1990.",
+      "score": -5.467587471008301,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 453823,
+      "title": "Illyria (Angel)",
+      "text": " The character is portrayed by Amy Acker.",
+      "score": -5.535833835601807,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 329039,
+      "title": "Elise Wassermann",
+      "text": " She is portrayed by actress Clémence Poésy.",
+      "score": -6.265771865844727,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 708120,
+      "title": "Eileen Stevens",
+      "text": " Eileen is best known as the voice of Sherry Leblanc from \"Yugioh 5Ds\", and Belldandy in \"Ah My Goddess\", her first major role in an anime series.",
+      "score": 4.359844207763672,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 551968,
+      "title": "Emily Deschanel",
+      "text": " She is best known for starring in the Fox crime procedural comedy-drama series \"Bones\" as Dr. Temperance Brennan from 2005 to 2017.",
+      "score": 4.2299323081970215,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 796615,
+      "title": "Pandemonium (1982 film)",
+      "text": " It had an ensemble cast including Eileen Brennan, Phil Hartman, Tab Hunter, Carol Kane, David Lander, Eve Arden, Paul Reubens, and Tom Smothers.",
+      "score": 3.7925143241882324,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 17715,
+      "title": "Eileen O'Brien (actress)",
+      "text": "Eileen O'Brien is an English actress who has played a wide variety of roles in British television over many years.",
+      "score": 2.785822868347168,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 711415,
+      "title": "Eileen Ryan",
+      "text": "Eileen Ryan (\"née\" Annucci; born October 16, 1928) is an American actress who has appeared in a number of movies and TV series.",
+      "score": 0.6794185638427734,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 360030,
+      "title": "Eileen Heckart",
+      "text": "Eileen Heckart (March 29, 1919 – December 31, 2001) was an American actress of film, stage, and television.",
+      "score": 0.6646316051483154,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 13038,
+      "title": "Eileen Colgan",
+      "text": "Eileen Colgan Simpson (20 January 1934 – 10 March 2014) was an Irish theatre, television and film actress.",
+      "score": 0.4541715383529663,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 456083,
+      "title": "Off the Rack",
+      "text": " The series stars Ed Asner and Eileen Brennan and was originally directed by Noam Pitlik.",
+      "score": 1.1041617393493652,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 240672,
+      "title": "Eileen Derbyshire",
+      "text": "Eileen Derbyshire, (born 6 October 1930) is a retired English actress, best known for her role as Emily Bishop in the soap opera \"Coronation Street\".",
+      "score": -1.3552249670028687,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 185007,
+      "title": "Jane Brennan",
+      "text": "Jane Brennan is an Irish actress.",
+      "score": -2.1258552074432373,
+      "sentence_idx": 0
+    }
+  ]
+}

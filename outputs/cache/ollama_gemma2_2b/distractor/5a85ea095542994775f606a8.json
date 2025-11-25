@@ -1,0 +1,232 @@
+{
+  "question": "What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "I need to find information about science fantasy young adult series with first-person narration.",
+      "action": "search[science fantasy YA first person]",
+      "action_type": "search",
+      "observation": "[1] First-person shooter engine:  First-person refers to the view where the players see the world from the eyes of their characters.\n[2] The Affair (Child novel):  This book is written in the first person.\n[3] The Affair (Child novel):  This book is written in the first person.\n[4] Animorphs:  It is told in first person, with all six main characters taking turns narrating the books through their own perspectives.\n[5] Aye, and Gomorrah, and other stories:  The stories consist of ten science ficti"
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find information about companion books that narrate the stories of enslaved worlds and alien species.",
+      "action": "search[science fantasy YA companion books enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Time Slave: Time Slave is a 1975 hybrid of historical fiction and science fiction by John Norman.\n[2] The Exotic Enchanter: The Exotic Enchanter is an anthology of four fantasy short stories edited by science fiction and fantasy authors L. Sprague de Camp and Christopher Stasheff.\n[3] Dessa Rose:  The book is a neo-slave narrative, incorporating many elements of traditional slave narratives.\n[4] FTL:2448:  Book One covered character creation, alien races, combat, equipment, and some scenario"
+    },
+    {
+      "step_number": 3,
+      "thought": "I need to combine the information about science fantasy YA series with companion books that narrate stories of enslaved worlds and alien species.",
+      "action": "lookup[science fantasy YA companion books enslaved worlds alien species]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 4,
+      "thought": "I'm struggling to find a match for this specific combination of information. I need to refine my search query.",
+      "action": "search[science fantasy YA series companion books enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Bruce Coville's Shapeshifters:  Both series include stories by award-winning fantasy and science-fiction authors such as Jane Yolen and Ray Bradbury, as well as other supernatural and extraterrestrial stories from a broad range of other writers.\n[3] Isaac Asimov's Robot City: Isaac"
+    },
+    {
+      "step_number": 5,
+      "thought": "I need to combine the information about science fantasy YA series with companion books that narrate stories of enslaved worlds and alien species.",
+      "action": "lookup[science fantasy YA series companion books enslaved worlds alien species]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 6,
+      "thought": "I'm struggling to find a match for this specific combination of information. I need to refine my search query.",
+      "action": "search[science fantasy YA series companion books enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Bruce Coville's Shapeshifters:  Both series include stories by award-winning fantasy and science-fiction authors such as Jane Yolen and Ray Bradbury, as well as other supernatural and extraterrestrial stories from a broad range of other writers.\n[3] Isaac Asimov's Robot City: Isaac"
+    },
+    {
+      "step_number": 7,
+      "thought": "I need to combine the information about science fantasy YA series with companion books that narrate stories of enslaved worlds and alien species.",
+      "action": "lookup[science fantasy YA series companion books enslaved worlds alien species]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 8,
+      "thought": "I'm still struggling to find a match for this specific combination of information. I need to refine my search query.",
+      "action": "search[science fantasy YA series companion books enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Bruce Coville's Shapeshifters:  Both series include stories by award-winning fantasy and science-fiction authors such as Jane Yolen and Ray Bradbury, as well as other supernatural and extraterrestrial stories from a broad range of other writers.\n[3] Isaac Asimov's Robot City: Isaac"
+    },
+    {
+      "step_number": 9,
+      "thought": "I need to combine the information about science fantasy YA series with companion books that narrate stories of enslaved worlds and alien species.",
+      "action": "lookup[science fantasy YA series companion books enslaved worlds alien species]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 10,
+      "thought": "I'm still struggling to find a match for this specific combination of information. I need to refine my search query.",
+      "action": "search[science fantasy YA series companion books enslaved worlds alien species]",
+      "action_type": "search",
+      "observation": "[1] Animorphs: Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.\n[2] Bruce Coville's Shapeshifters:  Both series include stories by award-winning fantasy and science-fiction authors such as Jane Yolen and Ray Bradbury, as well as other supernatural and extraterrestrial stories from a broad range of other writers.\n[3] Isaac Asimov's Robot City: Isaac"
+    }
+  ],
+  "final_answer": "Unable to determine answer",
+  "success": false,
+  "total_steps": 10,
+  "verification_label": null,
+  "verification_confidence": null,
+  "abstained": false,
+  "num_retrieved_passages": 21,
+  "retrieved_passages": [
+    {
+      "doc_id": 761453,
+      "title": "First-person shooter engine",
+      "text": " First-person refers to the view where the players see the world from the eyes of their characters.",
+      "score": -0.27769678831100464,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 149078,
+      "title": "The Affair (Child novel)",
+      "text": " This book is written in the first person.",
+      "score": -0.8564578294754028,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 14800,
+      "title": "The Affair (Child novel)",
+      "text": " This book is written in the first person.",
+      "score": -0.8564578294754028,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 77893,
+      "title": "Animorphs",
+      "text": " It is told in first person, with all six main characters taking turns narrating the books through their own perspectives.",
+      "score": -2.6067633628845215,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 729444,
+      "title": "Aye, and Gomorrah, and other stories",
+      "text": " The stories consist of ten science fiction tales, in the order the writer wrote them, followed by five fantasies, also in chronological order.",
+      "score": -5.465390205383301,
+      "sentence_idx": 6
+    },
+    {
+      "doc_id": 666216,
+      "title": "The Journal of Arthur Stirling",
+      "text": " It is written in a first-person perspective, with the main fictional character being Arthur Stirling.",
+      "score": -5.911263465881348,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 163036,
+      "title": "Scott Baker (writer)",
+      "text": " This novel was science fiction.",
+      "score": -6.185731410980225,
+      "sentence_idx": 8
+    },
+    {
+      "doc_id": 360880,
+      "title": "Scott Baker (writer)",
+      "text": " This novel was science fiction.",
+      "score": -6.185731410980225,
+      "sentence_idx": 8
+    },
+    {
+      "doc_id": 520892,
+      "title": "Scott Baker (writer)",
+      "text": " This novel was science fiction.",
+      "score": -6.185731410980225,
+      "sentence_idx": 8
+    },
+    {
+      "doc_id": 88180,
+      "title": "Todd Klick",
+      "text": " Science Fiction, Fantasy and Horror: Speculative Genre Exercises from Today’s Best Writers and Teachers\".",
+      "score": -6.274417400360107,
+      "sentence_idx": 4
+    },
+    {
+      "doc_id": 3164,
+      "title": "Time Slave",
+      "text": "Time Slave is a 1975 hybrid of historical fiction and science fiction by John Norman.",
+      "score": -4.824839115142822,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 24771,
+      "title": "The Exotic Enchanter",
+      "text": "The Exotic Enchanter is an anthology of four fantasy short stories edited by science fiction and fantasy authors L. Sprague de Camp and Christopher Stasheff.",
+      "score": -6.045143127441406,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 746560,
+      "title": "Dessa Rose",
+      "text": " The book is a neo-slave narrative, incorporating many elements of traditional slave narratives.",
+      "score": -6.251433372497559,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 130547,
+      "title": "FTL:2448",
+      "text": " Book One covered character creation, alien races, combat, equipment, and some scenarios.",
+      "score": -6.288887977600098,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 409262,
+      "title": "Brute Force (video game)",
+      "text": " The story is of a science-fiction setting where humans spread throughout the galaxy and tension arises with the threat of a hostile alien race that appears.",
+      "score": -7.160264015197754,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 744547,
+      "title": "The Race (Worldwar)",
+      "text": "The Race refers to the fictional alien invaders of Harry Turtledove's \"Worldwar\" tetralogy, \"Colonization\" trilogy and \"Homeward Bound\".",
+      "score": -7.528850555419922,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 576499,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -8.046161651611328,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 77892,
+      "title": "Animorphs",
+      "text": "Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.",
+      "score": -3.646461009979248,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 428739,
+      "title": "Bruce Coville's Shapeshifters",
+      "text": " Both series include stories by award-winning fantasy and science-fiction authors such as Jane Yolen and Ray Bradbury, as well as other supernatural and extraterrestrial stories from a broad range of other writers.",
+      "score": -3.72213077545166,
+      "sentence_idx": 6
+    },
+    {
+      "doc_id": 574350,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -5.752275466918945,
+      "sentence_idx": 5
+    },
+    {
+      "doc_id": 98343,
+      "title": "Isaac Asimov's Robot City",
+      "text": "Isaac Asimov's Robots and Aliens\" followed in this series, with the same protagonists and many other characters.",
+      "score": -5.752275466918945,
+      "sentence_idx": 5
+    }
+  ]
+}

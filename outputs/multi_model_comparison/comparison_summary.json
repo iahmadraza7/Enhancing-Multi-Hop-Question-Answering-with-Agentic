@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "backend": "groq",
+      "model": "llama-3.1-8b-instant",
+      "dataset": "distractor",
+      "num_examples": 5,
+      "em": 0.0,
+      "f1": 0.0,
+      "supporting_fact_f1": 0.0
+    },
+    {
+      "backend": "ollama",
+      "model": "llama3.2:3b",
+      "dataset": "distractor",
+      "num_examples": 5,
+      "em": 0.0,
+      "f1": 0.0,
+      "supporting_fact_f1": 0.21142857142857147
+    },
+    {
+      "backend": "ollama",
+      "model": "mistral:7b",
+      "dataset": "distractor",
+      "num_examples": 5,
+      "em": 0.0,
+      "f1": 0.04615384615384614,
+      "supporting_fact_f1": 0.21142857142857147
+    },
+    {
+      "backend": "ollama",
+      "model": "phi3:mini",
+      "dataset": "distractor",
+      "num_examples": 5,
+      "em": 0.0,
+      "f1": 0.0,
+      "supporting_fact_f1": 0.05714285714285715
+    },
+    {
+      "backend": "ollama",
+      "model": "gemma2:2b",
+      "dataset": "distractor",
+      "num_examples": 5,
+      "em": 0.0,
+      "f1": 0.0,
+      "supporting_fact_f1": 0.25142857142857145
+    }
+  ]
+}

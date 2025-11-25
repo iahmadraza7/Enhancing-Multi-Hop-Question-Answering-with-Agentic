@@ -1,0 +1,183 @@
+{
+  "question": "Were Scott Derrickson and Ed Wood of the same nationality?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "I need to find out the nationalities of Scott Derrickson and Ed Wood to compare them.",
+      "action": "search[Scott Derrickson nationality]",
+      "action_type": "search",
+      "observation": "[1] Scott Derrickson: Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer.\n[2] Scott Derrickson: Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer.\n[3] Ricky Reynolds: Derrick \"Ricky\" Scott Reynolds (born January 19, 1965 in Sacramento, California), is a former professional American football player who was selected by the Tampa Bay Buccaneers in the second round of the 1987 NFL Draft.\n[4] Derrick Mason: Derrick James Mas"
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find out the nationalities of Ed Wood.",
+      "action": "search[Ed Wood nationality]",
+      "action_type": "search",
+      "observation": "[1] Ed Wood: Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.\n[2] Ed Wood: Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.\n[3] Ed Wood: Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.\n[4] Ed Wood (film): Ed Wood is a 1994 American biographical period comedy-drama "
+    },
+    {
+      "step_number": 3,
+      "thought": "I need to compare the nationalities of Scott Derrickson and Ed Wood.",
+      "action": "lookup[Scott Derrickson nationality] Ed Wood nationality",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 4,
+      "thought": "I cannot find information about Ed Wood's nationality.",
+      "action": "finish[answer]",
+      "action_type": "finish",
+      "observation": "Finished with answer: answer"
+    }
+  ],
+  "final_answer": "answer",
+  "success": true,
+  "total_steps": 4,
+  "verification_label": "ABSTAIN",
+  "verification_confidence": 0.0,
+  "abstained": true,
+  "num_retrieved_passages": 20,
+  "retrieved_passages": [
+    {
+      "doc_id": 11758,
+      "title": "Scott Derrickson",
+      "text": "Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer.",
+      "score": 8.09749984741211,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 289820,
+      "title": "Scott Derrickson",
+      "text": "Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer.",
+      "score": 8.09749984741211,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 41748,
+      "title": "Ricky Reynolds",
+      "text": "Derrick \"Ricky\" Scott Reynolds (born January 19, 1965 in Sacramento, California), is a former professional American football player who was selected by the Tampa Bay Buccaneers in the second round of the 1987 NFL Draft.",
+      "score": 4.949841499328613,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 377531,
+      "title": "Derrick Mason",
+      "text": "Derrick James Mason (born January 17, 1974) is a former American football wide receiver who played for fifteen seasons in the National Football League (NFL).",
+      "score": 1.4716068506240845,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 426668,
+      "title": "Derrick Mason",
+      "text": "Derrick James Mason (born January 17, 1974) is a former American football wide receiver who played for fifteen seasons in the National Football League (NFL).",
+      "score": 1.4716068506240845,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 666906,
+      "title": "Derrick Mason",
+      "text": "Derrick James Mason (born January 17, 1974) is a former American football wide receiver who played for fifteen seasons in the National Football League (NFL).",
+      "score": 1.4716068506240845,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 404174,
+      "title": "Scott McNeil",
+      "text": "Scott McNeil (born 15 September 1962) is an Australian-born Canadian actor and voice actor.",
+      "score": 0.9275152087211609,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 718233,
+      "title": "Scott Dann",
+      "text": "Scott Dann (born 14 February 1987) is an English professional footballer who plays as a centre-back for Premier League club Crystal Palace.",
+      "score": 0.8351073265075684,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 302876,
+      "title": "Scott Paulin",
+      "text": "Scott Paulin (born February 13, 1950), is an American film and television actor.",
+      "score": 0.7878472208976746,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 647742,
+      "title": "Scott Paulin",
+      "text": "Scott Paulin (born February 13, 1950), is an American film and television actor.",
+      "score": 0.7878472208976746,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 658627,
+      "title": "Ed Wood",
+      "text": "Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.",
+      "score": 6.380815505981445,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 618084,
+      "title": "Ed Wood",
+      "text": "Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.",
+      "score": 6.380815505981445,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 187038,
+      "title": "Ed Wood",
+      "text": "Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.",
+      "score": 6.380815505981445,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 690685,
+      "title": "Ed Wood (film)",
+      "text": "Ed Wood is a 1994 American biographical period comedy-drama film directed and produced by Tim Burton, and starring Johnny Depp as cult filmmaker Ed Wood.",
+      "score": 6.159188270568848,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 658634,
+      "title": "Ed Wood (film)",
+      "text": "Ed Wood is a 1994 American biographical period comedy-drama film directed and produced by Tim Burton, and starring Johnny Depp as cult filmmaker Ed Wood.",
+      "score": 6.159188270568848,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 618087,
+      "title": "Ed Wood (film)",
+      "text": "Ed Wood is a 1994 American biographical period comedy-drama film directed and produced by Tim Burton, and starring Johnny Depp as cult filmmaker Ed Wood.",
+      "score": 6.159188270568848,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 270557,
+      "title": "James Wood (critic)",
+      "text": "James Douglas Graham Wood (born 1 November 1965 in Durham, England) is an English-American literary critic, essayist and novelist.",
+      "score": 4.717223167419434,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 782046,
+      "title": "Grahame Wood",
+      "text": "Grahame Wood is a British–American actor born in Toronto Canada.",
+      "score": 4.389930725097656,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 712904,
+      "title": "Elijah Wood",
+      "text": "Elijah Jordan Wood (born January 28, 1981) is an American actor, voice actor, DJ, and producer.",
+      "score": 4.225961685180664,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 586407,
+      "title": "Andrés Wood",
+      "text": "Andres Wood (born in 1965) is a Chilean film director, producer and writer.",
+      "score": 3.8930578231811523,
+      "sentence_idx": 0
+    }
+  ]
+}

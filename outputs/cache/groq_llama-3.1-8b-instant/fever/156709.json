@@ -1,0 +1,21 @@
+{
+  "question": "Adrienne Bailon is an accountant.",
+  "task_type": "fever",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "Error occurred",
+      "action": "N/A",
+      "action_type": "error",
+      "observation": "Error calling LLM: Error code: 401 - {'error': {'message': 'Invalid API Key', 'type': 'invalid_request_error', 'code': 'invalid_api_key'}}"
+    }
+  ],
+  "final_answer": "Unable to determine answer",
+  "success": false,
+  "total_steps": 1,
+  "verification_label": null,
+  "verification_confidence": null,
+  "abstained": false,
+  "num_retrieved_passages": 0,
+  "retrieved_passages": []
+}

@@ -1,0 +1,5 @@
+{"example_id": "75397", "claim": "Nikolaj Coster-Waldau worked with the Fox Broadcasting Company.", "predicted_label": "Unable to determine answer", "gold_label": "SUPPORTS", "label_correct": false, "evidence_f1": 0.0}
+{"example_id": "150448", "claim": "Roman Atwood is a content creator.", "predicted_label": "Unable to determine answer", "gold_label": "SUPPORTS", "label_correct": false, "evidence_f1": 0.0}
+{"example_id": "214861", "claim": "History of art includes architecture, dance, sculpture, music, painting, poetry literature, theatre, narrative, film, photography and graphic arts.", "predicted_label": "Unable to determine answer", "gold_label": "SUPPORTS", "label_correct": false, "evidence_f1": 0.0}
+{"example_id": "156709", "claim": "Adrienne Bailon is an accountant.", "predicted_label": "Unable to determine answer", "gold_label": "REFUTES", "label_correct": false, "evidence_f1": 0.0}
+{"example_id": "83235", "claim": "System of a Down briefly disbanded in limbo.", "predicted_label": "Unable to determine answer", "gold_label": "NOT ENOUGH INFO", "label_correct": false, "evidence_f1": 1.0}

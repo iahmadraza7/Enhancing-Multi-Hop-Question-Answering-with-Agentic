@@ -1,0 +1,218 @@
+{
+  "question": "Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?",
+  "task_type": "hotpot",
+  "steps": [
+    {
+      "step_number": 1,
+      "thought": "I need to find the locations of the Laleli Mosque and Esma Sultan Mansion to determine if they are in the same neighborhood.",
+      "action": "search[Laleli Mosque location]",
+      "action_type": "search",
+      "observation": "[1] Firuz Agha Mosque:  The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.\n[2] Iranian Mosque, Bur Dubai: The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.\n[3] Küçük Mecidiye Mosque:  The mosque is located on the Çırağan Street near the"
+    },
+    {
+      "step_number": 2,
+      "thought": "I need to find the locations of the Esma Sultan Mansion and determine if they are in the same neighborhood as the Laleli Mosque.",
+      "action": "search[Esma Sultan Mansion location]",
+      "action_type": "search",
+      "observation": "[1] Wall of Jericho:  It is built of undressed stones and is located at the archaeological mound known as Tell es-Sultan, in the city of Jericho on the West Bank.\n[2] House of Wonders:  It is located between the Old Fort and the Palace Museum (and former Sultan's Palace).\n[3] Mihrimah Sultan Mosque (Edirnekapı): The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.\n[4] Sultan A"
+    },
+    {
+      "step_number": 3,
+      "thought": "I need to compare the locations of the Laleli Mosque and Esma Sultan Mansion to determine if they are in the same neighborhood. I will use lookup to find their locations.",
+      "action": "lookup[Laleli Mosque location]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 4,
+      "thought": "I need to find the locations of the Esma Sultan Mansion and determine if they are in the same neighborhood as the Laleli Mosque.",
+      "action": "lookup[Esma Sultan Mansion location]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 5,
+      "thought": "I am unable to answer this question without finding the locations of both the Laleli Mosque and Esma Sultan Mansion.",
+      "action": "search[Laleli Mosque location]",
+      "action_type": "search",
+      "observation": "[1] Firuz Agha Mosque:  The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.\n[2] Iranian Mosque, Bur Dubai: The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.\n[3] Küçük Mecidiye Mosque:  The mosque is located on the Çırağan Street near the"
+    },
+    {
+      "step_number": 6,
+      "thought": "I need to find the locations of the Esma Sultan Mansion and determine if they are in the same neighborhood as the Laleli Mosque.",
+      "action": "lookup[Esma Sultan Mansion location]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 7,
+      "thought": "I am unable to answer this question without finding the locations of both the Laleli Mosque and Esma Sultan Mansion.",
+      "action": "search[Laleli Mosque location]",
+      "action_type": "search",
+      "observation": "[1] Firuz Agha Mosque:  The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.\n[2] Iranian Mosque, Bur Dubai: The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.\n[3] Küçük Mecidiye Mosque:  The mosque is located on the Çırağan Street near the"
+    },
+    {
+      "step_number": 8,
+      "thought": "I need to find the locations of the Esma Sultan Mansion and determine if they are in the same neighborhood as the Laleli Mosque.",
+      "action": "lookup[Esma Sultan Mansion location]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    },
+    {
+      "step_number": 9,
+      "thought": "No thought provided",
+      "action": "search[Laleli Mosque location]",
+      "action_type": "search",
+      "observation": "[1] Firuz Agha Mosque:  The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.\n[2] Iranian Mosque, Bur Dubai: The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.\n[3] Küçük Mecidiye Mosque:  The mosque is located on the Çırağan Street near the"
+    },
+    {
+      "step_number": 10,
+      "thought": "I need to find the locations of the Esma Sultan Mansion and determine if they are in the same neighborhood as the Laleli Mosque.",
+      "action": "lookup[Esma Sultan Mansion location]",
+      "action_type": "lookup",
+      "observation": "No matches found."
+    }
+  ],
+  "final_answer": "Unable to determine answer",
+  "success": false,
+  "total_steps": 10,
+  "verification_label": null,
+  "verification_confidence": null,
+  "abstained": false,
+  "num_retrieved_passages": 19,
+  "retrieved_passages": [
+    {
+      "doc_id": 38166,
+      "title": "Firuz Agha Mosque",
+      "text": " The mosque is located in the historical center of the city, on the Divanyolu Street, close to other prominent historical landmarks, Sultanahmet Mosque, Aya Sofya and Basilica Cistern.",
+      "score": 0.39308443665504456,
+      "sentence_idx": 3
+    },
+    {
+      "doc_id": 138067,
+      "title": "Iranian Mosque, Bur Dubai",
+      "text": "The Iranian Mosque (also known as the Ali ibn Abi Talib Iranian Mosque) is a Shia mosque located near the old Textile Souk in the Bur Dubai district of Dubai, United Arab Emirates.",
+      "score": -0.27994346618652344,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 773927,
+      "title": "Küçük Mecidiye Mosque",
+      "text": " The mosque is located on the Çırağan Street near the entrance to the Yıldız Park.",
+      "score": -0.2902209758758545,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 638031,
+      "title": "Küçük Mecidiye Mosque",
+      "text": " The mosque is located on the Çırağan Street near the entrance to the Yıldız Park.",
+      "score": -0.2902209758758545,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 104147,
+      "title": "As Syakirin Mosque",
+      "text": " The mosque is situated near the Suria KLCC shopping centre and the Petronas Twin Towers, the tallest twin towers in the world.",
+      "score": -0.3100512623786926,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 708853,
+      "title": "Nusretiye Mosque",
+      "text": "Nusretiye Mosque is an ornate mosque located in Tophane district of Beyoğlu, Istanbul, Turkey.",
+      "score": -0.7976329922676086,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 503623,
+      "title": "Grand Jamia Mosque, Lahore",
+      "text": "Grand Jamia Mosque Lahore is a mosque located in Bahria Town, Lahore, Pakistan.",
+      "score": -0.9570498466491699,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 503626,
+      "title": "Manchester Central Mosque",
+      "text": " Sometimes referred to as Jamia Mosque, it is situated in the middle of Victoria Park, Manchester close to the Curry Mile.",
+      "score": -1.2571403980255127,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 607163,
+      "title": "Mihrimah Sultan Mosque (Edirnekapı)",
+      "text": "The Mihrimah Sultan Mosque (Turkish: 'Mihrimah Sultan Camii' ) is an Ottoman mosque located in the Edirnekapı neighborhood near the Byzantine land walls of Istanbul, Turkey.",
+      "score": -1.5142645835876465,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 441158,
+      "title": "Gazi Atik Ali Pasha Mosque",
+      "text": "The Gazi Atik Ali Pasha Mosque (Turkish: \"Gazi Atik Ali Paşa Camii\" ) is an old Ottoman mosque located in the Çemberlitaş neighbourhood of the Fatih district in Istanbul, Turkey.",
+      "score": -1.589510440826416,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 114650,
+      "title": "Wall of Jericho",
+      "text": " It is built of undressed stones and is located at the archaeological mound known as Tell es-Sultan, in the city of Jericho on the West Bank.",
+      "score": 3.4390032291412354,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 691009,
+      "title": "House of Wonders",
+      "text": " It is located between the Old Fort and the Palace Museum (and former Sultan's Palace).",
+      "score": 1.123118281364441,
+      "sentence_idx": 2
+    },
+    {
+      "doc_id": 183440,
+      "title": "Sultan Amir Ahmad Bathhouse",
+      "text": "Sultan Amir Ahmad Bathhouse (Persian: حمام سلطان امیر احمد‎ ‎ , Hammam-e Sultan Amir Ahmad), also known as the Qasemi Bathhouse, is a traditional Iranian public bathhouse in Kashan, Iran.",
+      "score": -1.9279693365097046,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 549244,
+      "title": "Brunei River",
+      "text": " The Istana Nurul Iman, the official residence of the Sultan of Brunei, stands on its banks.",
+      "score": -2.475862979888916,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 32325,
+      "title": "Sultan Ahmed Mosque",
+      "text": "The Sultan Ahmed Mosque or Sultan Ahmet Mosque (Turkish: \"Sultan Ahmet Camii\" ) is a historic mosque located in Istanbul, Turkey.",
+      "score": -2.604285717010498,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 607177,
+      "title": "Sultan Ahmed Mosque",
+      "text": "The Sultan Ahmed Mosque or Sultan Ahmet Mosque (Turkish: \"Sultan Ahmet Camii\" ) is a historic mosque located in Istanbul, Turkey.",
+      "score": -2.604285717010498,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 210856,
+      "title": "Fethi Paşa Korusu",
+      "text": " It is located between Kuzguncuk and Sultantepe neighborhoods in district Üsküdar on the",
+      "score": -2.6417927742004395,
+      "sentence_idx": 1
+    },
+    {
+      "doc_id": 677416,
+      "title": "Esek Hopkins House",
+      "text": "The Esek Hopkins House is an historic home on 97 Admiral Street (just off Route 146) on the north side of Providence, Rhode Island.",
+      "score": -2.8051095008850098,
+      "sentence_idx": 0
+    },
+    {
+      "doc_id": 691010,
+      "title": "House of Wonders",
+      "text": " It is one of six palaces built by Barghash bin Said, second Sultan of Zanzibar, and it is said to be located on the site of the 17th-century palace of Zanzibari queen Fatuma.",
+      "score": -2.883106231689453,
+      "sentence_idx": 3
+    }
+  ]
+}
